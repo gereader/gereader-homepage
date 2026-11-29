@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T08:23:02.586318+00:00",
+  "last_updated": "2026-11-29T21:36:13.948932+00:00",
   "article_count": 113,
   "sources": [
     "Ars Technica - Gadgets",
@@ -123,6 +123,7 @@
     "ise",
     "jason henderson",
     "javascript",
+    "juniper",
     "kagi",
     "kagi mail",
     "kindle",
@@ -153,6 +154,7 @@
     "navigation blog",
     "netbox",
     "netconf",
+    "netdevops",
     "netflix",
     "netlab",
     "network",
@@ -243,6 +245,21 @@
     "zerodays"
   ],
   "articles": [
+    {
+      "title": "Getting Started With Juniper PyEZ Library",
+      "link": "https://www.packetswitch.co.uk/getting-started-with-juniper-pyez-library/",
+      "published": "Sun, 29 Nov 2026 17:04:00 GMT",
+      "published_parsed": "2026-11-29T17:04:00+00:00",
+      "source": "Packet Switch",
+      "image": "https://storage.ghost.io/c/27/3a/273a3b8f-882f-4589-9659-f17410001182/content/images/2026/11/blog-banners-all-8-.png",
+      "summary": "In this blog post, we're diving into how to use the PyEZ Python library to interact with Juniper devices. I'll be working with a Juniper vMX device as our example",
+      "tags": [
+        "juniper",
+        "netdevops",
+        "networking",
+        "python"
+      ]
+    },
     {
       "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
       "link": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/",
@@ -1380,20 +1397,6 @@
       "tags": [
         "ansible-course",
         "networking"
-      ]
-    },
-    {
-      "title": "Managing Palo Alto App-ID Changes Using Threat Signature Indicators (TSID)",
-      "link": "https://www.packetswitch.co.uk/managing-changes-in-palo-alto-app-ids-using-threat-signature-indicators-tsid/",
-      "published": "Sun, 25 Oct 2026 20:21:00 GMT",
-      "published_parsed": "2026-10-25T20:21:00+00:00",
-      "source": "Packet Switch",
-      "image": "https://storage.ghost.io/c/27/3a/273a3b8f-882f-4589-9659-f17410001182/content/images/2024/09/tsid.png",
-      "summary": "In this blog post, we will look at using Threat Signature Indicators (TSID) that will help you get an advanced indication of any impact on your traffic as a result of upcoming App-ID changes.",
-      "tags": [
-        "firewall",
-        "networking",
-        "palo alto"
       ]
     },
     {
