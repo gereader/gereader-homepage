@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T04:00:07.407428+00:00",
+  "last_updated": "2026-11-30T20:00:15.507019+00:00",
   "article_count": 113,
   "sources": [
     "Ars Technica - Gadgets",
@@ -13,7 +13,6 @@
   "tags": [
     "aci",
     "adversary in the middle",
-    "agent365",
     "agents",
     "ai",
     "ai data centers",
@@ -72,7 +71,6 @@
     "consumer advocacy",
     "containers",
     "content delivery networks",
-    "copilot",
     "cruise missiles",
     "cryptocurrency",
     "cumulus linux",
@@ -107,6 +105,7 @@
     "firewalls",
     "gmail",
     "google",
+    "grapheneos",
     "gre",
     "grok bot",
     "grok build",
@@ -139,12 +138,12 @@
     "load balancing",
     "malware",
     "microsoft",
-    "microsoft ignite",
     "microsoft outage",
     "microsoft windows server 2028 public preview",
     "military drones",
     "missiles",
     "monitors",
+    "motorola",
     "mpls",
     "mpls vpn",
     "mpls-te",
@@ -176,6 +175,9 @@
     "palo alto",
     "pedal assist bikes",
     "phonebox",
+    "pixel",
+    "pixel 10",
+    "pixel 9a",
     "podcast",
     "policy",
     "privacy",
@@ -245,6 +247,50 @@
     "zerodays"
   ],
   "articles": [
+    {
+      "title": "⏰ Last call: 40% off training ends at midnight",
+      "link": "https://www.packetcoders.io/last-call-40-off-training-ends-at-midnight/",
+      "published": "Mon, 30 Nov 2026 15:42:45 GMT",
+      "published_parsed": "2026-11-30T15:42:45+00:00",
+      "source": "Packet Coders",
+      "image": "https://storage.ghost.io/c/49/77/497795e8-85fb-4775-848e-ee5126597212/content/images/2026/11/04-fri-27-nov-black-friday-terminal-2.png",
+      "summary": "Our Black Friday sale ends tonight (Monday 30th Nov) at midnight UK time. Just use code BLACKFRIDAY40 for 40% off: ✅ Yearly membership: £126 / $168 (normally £210 / $280) ✅ Agentic AI for Network Automation Bootcamp ✅ Network Automation Bootcamp (on-demand) ➜ Register now And if",
+      "tags": [
+        "networking"
+      ]
+    },
+    {
+      "title": "After 15 months with GrapheneOS, I won't go back to stock Android",
+      "link": "https://arstechnica.com/gadgets/2026/11/after-15-months-with-grapheneos-i-wont-go-back-to-stock-android/",
+      "published": "Mon, 30 Nov 2026 12:00:18 +0000",
+      "published_parsed": "2026-11-30T12:00:18+00:00",
+      "source": "Ars Technica - Gadgets",
+      "image": null,
+      "summary": "It's not for everyone, but GrapheneOS isn't as much of a compromise as you might think.",
+      "tags": [
+        "android",
+        "features",
+        "grapheneos",
+        "motorola",
+        "pixel",
+        "pixel 10",
+        "pixel 9a",
+        "tech"
+      ]
+    },
+    {
+      "title": "netlab: Static Routes on Host Nodes",
+      "link": "https://blog.ipspace.net/2026/11/netlab-host-static-routes/?utm_source=atom_feed",
+      "published": "2026-11-30T07:18:00+01:00",
+      "published_parsed": "2026-11-30T07:18:00+01:00",
+      "source": "ipSpace Blog",
+      "image": null,
+      "summary": "Ievgen Bondarenko published an interesting conundrum in a GitHub discussion: netlab does not configure the required static routes on Linux containers if you use custom IP prefixes. Here’s the gist of his lab topology ( read this first if you can’t figure out why the following YAML works): provider:...",
+      "tags": [
+        "netlab",
+        "networking"
+      ]
+    },
     {
       "title": "Getting Started With Juniper PyEZ Library",
       "link": "https://www.packetswitch.co.uk/getting-started-with-juniper-pyez-library/",
@@ -795,22 +841,6 @@
       "tags": [
         "networking",
         "worth reading"
-      ]
-    },
-    {
-      "title": "Copilot is \"the new OS for work,\" and now Office runs inside of it",
-      "link": "https://arstechnica.com/gadgets/2026/11/microsoft-calls-copilot-the-new-os-for-work-at-ignite-keynote/",
-      "published": "Wed, 18 Nov 2026 00:27:29 +0000",
-      "published_parsed": "2026-11-18T00:27:29+00:00",
-      "source": "Ars Technica - Gadgets",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/MS_New_Ecosystem_Stack_AI.png",
-      "summary": "Word, Excel, and PowerPoint now live inside Copilot; always-on agents are next.",
-      "tags": [
-        "agent365",
-        "ai",
-        "copilot",
-        "microsoft ignite",
-        "tech"
       ]
     },
     {
@@ -1860,32 +1890,6 @@
         "netlab",
         "networking",
         "virtualization"
-      ]
-    },
-    {
-      "title": "Track LLM API Costs with genai-prices",
-      "link": "https://www.packetcoders.io/track-llm-api-costs-with-genai-prices/",
-      "published": "Tue, 01 Sep 2026 11:16:32 GMT",
-      "published_parsed": "2026-09-01T11:16:32+00:00",
-      "source": "Packet Coders",
-      "image": "https://storage.ghost.io/c/49/77/497795e8-85fb-4775-848e-ee5126597212/content/images/2026/08/4dc57372-6c26-45dc-a888-466cadfbc7c9-Untitled-design---2025-09-12T090749.973.png",
-      "summary": "Tip: Use the genai-prices Python library to calculate the estimated cost of calling LLM inference APIs. This avoids maintaining your own pricing table and lets you report token counts and cost for each request. Below is an example: # Install: uv add openai genai-prices from openai import OpenAI from",
-      "tags": [
-        "networking",
-        "tips"
-      ]
-    },
-    {
-      "title": "MUST READ: Git – Going Pro",
-      "link": "https://blog.ipspace.net/2026/09/worth-reading-git-going-pro/?utm_source=atom_feed",
-      "published": "2026-09-01T07:31:00+02:00",
-      "published_parsed": "2026-09-01T07:31:00+02:00",
-      "source": "ipSpace Blog",
-      "image": null,
-      "summary": "I sure wish Tony Mattke had started publishing his Git-related blog posts in 2017 when I was still struggling with the basics. In his latest Going Pro article he covers: Using SSH keys with Git and GitHub Pre-commit hooks GitHub Actions and linting GitHub Branch protection PR reviews gh CLI...",
-      "tags": [
-        "networking",
-        "worth reading"
       ]
     }
   ]

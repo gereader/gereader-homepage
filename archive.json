@@ -1,7 +1,51 @@
 {
-  "last_updated": "2026-11-30T04:00:07.385028+00:00",
-  "article_count": 2416,
+  "last_updated": "2026-11-30T20:00:15.486216+00:00",
+  "article_count": 2419,
   "articles": [
+    {
+      "title": "⏰ Last call: 40% off training ends at midnight",
+      "link": "https://www.packetcoders.io/last-call-40-off-training-ends-at-midnight/",
+      "published": "Mon, 30 Nov 2026 15:42:45 GMT",
+      "published_parsed": "2026-11-30T15:42:45+00:00",
+      "source": "Packet Coders",
+      "image": "https://storage.ghost.io/c/49/77/497795e8-85fb-4775-848e-ee5126597212/content/images/2026/11/04-fri-27-nov-black-friday-terminal-2.png",
+      "summary": "Our Black Friday sale ends tonight (Monday 30th Nov) at midnight UK time. Just use code BLACKFRIDAY40 for 40% off: ✅ Yearly membership: £126 / $168 (normally £210 / $280) ✅ Agentic AI for Network Automation Bootcamp ✅ Network Automation Bootcamp (on-demand) ➜ Register now And if",
+      "tags": [
+        "networking"
+      ]
+    },
+    {
+      "title": "After 15 months with GrapheneOS, I won't go back to stock Android",
+      "link": "https://arstechnica.com/gadgets/2026/11/after-15-months-with-grapheneos-i-wont-go-back-to-stock-android/",
+      "published": "Mon, 30 Nov 2026 12:00:18 +0000",
+      "published_parsed": "2026-11-30T12:00:18+00:00",
+      "source": "Ars Technica - Gadgets",
+      "image": null,
+      "summary": "It's not for everyone, but GrapheneOS isn't as much of a compromise as you might think.",
+      "tags": [
+        "android",
+        "features",
+        "grapheneos",
+        "motorola",
+        "pixel",
+        "pixel 10",
+        "pixel 9a",
+        "tech"
+      ]
+    },
+    {
+      "title": "netlab: Static Routes on Host Nodes",
+      "link": "https://blog.ipspace.net/2026/11/netlab-host-static-routes/?utm_source=atom_feed",
+      "published": "2026-11-30T07:18:00+01:00",
+      "published_parsed": "2026-11-30T07:18:00+01:00",
+      "source": "ipSpace Blog",
+      "image": null,
+      "summary": "Ievgen Bondarenko published an interesting conundrum in a GitHub discussion: netlab does not configure the required static routes on Linux containers if you use custom IP prefixes. Here’s the gist of his lab topology ( read this first if you can’t figure out why the following YAML works): provider:...",
+      "tags": [
+        "netlab",
+        "networking"
+      ]
+    },
     {
       "title": "Getting Started With Juniper PyEZ Library",
       "link": "https://www.packetswitch.co.uk/getting-started-with-juniper-pyez-library/",
