@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T20:00:15.507019+00:00",
+  "last_updated": "2026-12-01T11:34:20.969153+00:00",
   "article_count": 113,
   "sources": [
     "Ars Technica - Gadgets",
@@ -13,6 +13,7 @@
   "tags": [
     "aci",
     "adversary in the middle",
+    "agentic ai",
     "agents",
     "ai",
     "ai data centers",
@@ -22,6 +23,9 @@
     "air travel",
     "aircraft",
     "airlines",
+    "airpods",
+    "airpods max",
+    "airtag",
     "alpine",
     "amanda silver",
     "amazon",
@@ -34,6 +38,7 @@
     "ansible-course",
     "anthropic",
     "apple",
+    "apple watch",
     "apps",
     "arp",
     "ars live",
@@ -44,24 +49,20 @@
     "azure",
     "backblaze",
     "backup",
-    "best buy",
     "bgp",
     "big tech",
     "biz & it",
     "blockchain",
     "blog",
-    "blu-ray",
-    "bootkits",
     "breaches",
     "bridging",
     "broadcom",
     "browser alpha",
-    "buffer overflow",
-    "cerfificate authority",
     "certifications",
     "chainalysis",
     "change management",
     "check-ins",
+    "china",
     "claude",
     "cloud",
     "cloud computing",
@@ -81,19 +82,14 @@
     "design",
     "dhcp",
     "disa stig",
-    "disclosure",
     "dmvpn",
     "dns",
     "docker",
     "drone boats",
     "drone strikes",
     "drones",
-    "dvd",
-    "e-bikes",
     "eigrp",
-    "electric bikes",
     "email",
-    "encryption",
     "espionage",
     "evpn",
     "exploits",
@@ -103,6 +99,7 @@
     "federal aviation administration",
     "firewall",
     "firewalls",
+    "generative ai",
     "gmail",
     "google",
     "grapheneos",
@@ -112,6 +109,7 @@
     "hacking",
     "high availability",
     "history",
+    "humanoid robots",
     "independent browser engine",
     "inference",
     "intel",
@@ -173,7 +171,6 @@
     "outages",
     "overlay networks",
     "palo alto",
-    "pedal assist bikes",
     "phonebox",
     "pixel",
     "pixel 10",
@@ -186,6 +183,8 @@
     "python",
     "qos",
     "reviews",
+    "robotics",
+    "robots",
     "routers",
     "russia",
     "russia invasion of ukraine",
@@ -204,10 +203,10 @@
     "silicon valley",
     "smartphones",
     "snmp",
+    "software",
     "software gone wild",
     "spacex starlink",
     "spacex starshield",
-    "specialized",
     "sr-mpls",
     "srv6",
     "ssh",
@@ -220,12 +219,12 @@
     "tcp",
     "tech",
     "telecommunications",
+    "tesla",
+    "tesla optimus",
     "tips",
-    "tls",
     "tradertraitor",
     "traffic engineering",
     "training",
-    "transport layer security",
     "uefi",
     "ukraine",
     "ukraine starlink",
@@ -247,6 +246,89 @@
     "zerodays"
   ],
   "articles": [
+    {
+      "title": "Caring About Your Work in the Age of LLMs",
+      "link": "https://blog.ipspace.net/2026/12/worth-reading-caring-about-your-work/?utm_source=atom_feed",
+      "published": "2026-12-01T08:06:00+01:00",
+      "published_parsed": "2026-12-01T08:06:00+01:00",
+      "source": "ipSpace Blog",
+      "image": null,
+      "summary": "Leo Fleskes wrote a wonderful article arguing why we should still care about our work regardless of what tools we use to produce it. An absolute must-read in these crazy times. You should also read the No AI Slop Manifesto if you’re looking for something more actionable.",
+      "tags": [
+        "ai",
+        "networking",
+        "worth reading"
+      ]
+    },
+    {
+      "title": "VMware migration reduces Romanoff Renovations IT costs by 40 percent",
+      "link": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
+      "published": "Mon, 30 Nov 2026 23:29:26 +0000",
+      "published_parsed": "2026-11-30T23:29:26+00:00",
+      "source": "Ars Technica - Tech",
+      "image": null,
+      "summary": "\"We made our accounting folks extremely ecstatic.\"",
+      "tags": [
+        "biz & it",
+        "microsoft",
+        "software",
+        "vmware"
+      ]
+    },
+    {
+      "title": "China’s new export rules may block US access to robotics hardware",
+      "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+      "published": "Mon, 30 Nov 2026 22:07:30 +0000",
+      "published_parsed": "2026-11-30T22:07:30+00:00",
+      "source": "Ars Technica - Gadgets",
+      "image": null,
+      "summary": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
+      "tags": [
+        "ai",
+        "china",
+        "humanoid robots",
+        "robotics",
+        "robots",
+        "tech",
+        "tesla",
+        "tesla optimus"
+      ]
+    },
+    {
+      "title": "Apple launches its first (RED) products in three years",
+      "link": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
+      "published": "Mon, 30 Nov 2026 21:27:12 +0000",
+      "published_parsed": "2026-11-30T21:27:12+00:00",
+      "source": "Ars Technica - Gadgets",
+      "image": null,
+      "summary": "(RED) Apple products return for World AIDS day.",
+      "tags": [
+        "airpods",
+        "airpods max",
+        "airtag",
+        "apple",
+        "apple watch",
+        "tech"
+      ]
+    },
+    {
+      "title": "Amazon takes another shot at productivity software, this time with AI agents",
+      "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+      "published": "Mon, 30 Nov 2026 20:13:36 +0000",
+      "published_parsed": "2026-11-30T20:13:36+00:00",
+      "source": "Ars Technica - Tech",
+      "image": null,
+      "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+      "tags": [
+        "agentic ai",
+        "ai",
+        "amazon",
+        "amazon web services",
+        "biz & it",
+        "generative ai",
+        "software"
+      ]
+    },
     {
       "title": "⏰ Last call: 40% off training ends at midnight",
       "link": "https://www.packetcoders.io/last-call-40-off-training-ends-at-midnight/",
@@ -799,38 +881,6 @@
       ]
     },
     {
-      "title": "Best Buy sells Blu-rays online and in-store again",
-      "link": "https://arstechnica.com/gadgets/2026/11/best-buy-sells-blu-rays-again-after-quitting-the-business-in-2024/",
-      "published": "Wed, 18 Nov 2026 19:31:17 +0000",
-      "published_parsed": "2026-11-18T19:31:17+00:00",
-      "source": "Ars Technica - Gadgets",
-      "image": null,
-      "summary": "Popular titles like The Odyssey are being “sold & shipped by Best Buy.\"",
-      "tags": [
-        "best buy",
-        "blu-ray",
-        "dvd",
-        "tech"
-      ]
-    },
-    {
-      "title": "It shouldn’t be this easy to pedal 25 mph: Specialized’s Turbo Vado 3 Evo",
-      "link": "https://arstechnica.com/gadgets/2026/11/it-shouldnt-be-this-easy-to-pedal-25-mph-specializeds-turbo-vado-3-evo/",
-      "published": "Wed, 18 Nov 2026 17:53:59 +0000",
-      "published_parsed": "2026-11-18T17:53:59+00:00",
-      "source": "Ars Technica - Gadgets",
-      "image": null,
-      "summary": "This commuter bike will have you blazing through streets without any range anxiety.",
-      "tags": [
-        "e-bikes",
-        "electric bikes",
-        "pedal assist bikes",
-        "reviews",
-        "specialized",
-        "tech"
-      ]
-    },
-    {
       "title": "Worth Reading: LLM-Based Program Verification",
       "link": "https://blog.ipspace.net/2026/11/worth-reading-llm-program-verification/?utm_source=atom_feed",
       "published": "2026-11-18T11:55:00+01:00",
@@ -1332,23 +1382,6 @@
       ]
     },
     {
-      "title": "Code-execution flaw in UEFI firmware affects most servers on planet Earth",
-      "link": "https://arstechnica.com/security/2026/10/code-execution-flaw-in-uefi-firmware-threatens-most-servers-on-planet-earth/",
-      "published": "Tue, 27 Oct 2026 20:25:55 +0000",
-      "published_parsed": "2026-10-27T20:25:55+00:00",
-      "source": "Ars Technica - Tech",
-      "image": null,
-      "summary": "Critical flaw in EDK2 allows attackers to execute code early in the boot process.",
-      "tags": [
-        "biz & it",
-        "bootkits",
-        "buffer overflow",
-        "disclosure",
-        "security",
-        "uefi"
-      ]
-    },
-    {
       "title": "Nexus OS Fails to Send Syslog Records to a Silent Host",
       "link": "https://blog.ipspace.net/2026/10/nexus-os-logging-silent-host/?utm_source=atom_feed",
       "published": "2026-10-27T11:02:00+01:00",
@@ -1439,23 +1472,6 @@
       "summary": "All the videos in the Data Center Fabric Architectures webinar are now available without a valid ipSpace.net account. The webinar hasn’t been updated in years, so the vendor-specific information is mostly obsolete. However, I’m sure you’ll still find the requirements , architectures , designs , and...",
       "tags": [
         "networking"
-      ]
-    },
-    {
-      "title": "Disgraced eMudhra drops out of TLS business after using cert private key of 4",
-      "link": "https://arstechnica.com/security/2026/10/disgraced-emudhra-drops-out-of-tls-business-following-certificate-debacle/",
-      "published": "Thu, 22 Oct 2026 20:17:52 +0000",
-      "published_parsed": "2026-10-22T20:17:52+00:00",
-      "source": "Ars Technica - Tech",
-      "image": null,
-      "summary": "Flubbed key signing \"ceremony\" allowed minting of web credentials for any site.",
-      "tags": [
-        "biz & it",
-        "cerfificate authority",
-        "encryption",
-        "security",
-        "tls",
-        "transport layer security"
       ]
     },
     {
@@ -1876,20 +1892,6 @@
         "netlab",
         "networking",
         "sr-mpls"
-      ]
-    },
-    {
-      "title": "Networking Aspects of Running VMs in Containers",
-      "link": "https://blog.ipspace.net/2026/09/running-virtual-machines-in-containers/?utm_source=atom_feed",
-      "published": "2026-09-02T07:44:00+02:00",
-      "published_parsed": "2026-09-02T07:44:00+02:00",
-      "source": "ipSpace Blog",
-      "image": null,
-      "summary": "The vrnetlab project and its containerlab fork implement a wonderful idea: let’s package virtual machines (primarily network devices that cannot be containerized) as containers to use reliable orchestration tools like containerlab to provision network topologies. That approach might have a few...",
-      "tags": [
-        "netlab",
-        "networking",
-        "virtualization"
       ]
     }
   ]
