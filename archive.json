@@ -1,7 +1,105 @@
 {
-  "last_updated": "2026-12-01T11:34:20.938594+00:00",
-  "article_count": 2424,
+  "last_updated": "2026-12-02T12:17:42.353782+00:00",
+  "article_count": 2430,
   "articles": [
+    {
+      "title": "Amazing: Running Linux in Your Browser",
+      "link": "https://blog.ipspace.net/2026/12/worth-reading-linux-in-browser/?utm_source=atom_feed",
+      "published": "2026-12-02T08:01:00+01:00",
+      "published_parsed": "2026-12-02T08:01:00+01:00",
+      "source": "ipSpace Blog",
+      "image": null,
+      "summary": "Julien Dhaille pointed me to an awesome project: A real Linux kernel, compiled to WebAssembly , so it can run in a web browser. Open unkernel.dev and you’ll have a running Linux desktop in a few seconds. It’s obviously “a bit” slow, but it was responsive enough for small experiments on my MacBook...",
+      "tags": [
+        "networking",
+        "worth reading"
+      ]
+    },
+    {
+      "title": "FAA's root cause analysis of nationwide ground stop may neglect bigger problem",
+      "link": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/",
+      "published": "Tue, 01 Dec 2026 22:51:08 +0000",
+      "published_parsed": "2026-12-01T22:51:08+00:00",
+      "source": "Ars Technica - Gadgets",
+      "image": null,
+      "summary": "The FAA head flagged a tech issue without committing to a better process.",
+      "tags": [
+        "air traffic control",
+        "air travel",
+        "airlines",
+        "faa",
+        "federal aviation administration",
+        "hewlett packard enterprise",
+        "hpe",
+        "l3harris",
+        "national airspace system",
+        "routers",
+        "tech"
+      ]
+    },
+    {
+      "title": "Xerox printers’ QR codes send UK users to Chinese porn",
+      "link": "https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/",
+      "published": "Tue, 01 Dec 2026 21:10:04 +0000",
+      "published_parsed": "2026-12-01T21:10:04+00:00",
+      "source": "Ars Technica - Gadgets",
+      "image": null,
+      "summary": "Xerox is making new QR code stickers for the affected devices in the UK.",
+      "tags": [
+        "printers",
+        "tech",
+        "xerox"
+      ]
+    },
+    {
+      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+      "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+      "published": "Tue, 01 Dec 2026 19:17:08 +0000",
+      "published_parsed": "2026-12-01T19:17:08+00:00",
+      "source": "Ars Technica - Tech",
+      "image": null,
+      "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
+      "tags": [
+        "ai",
+        "anthropic",
+        "biz & it",
+        "features",
+        "lattices",
+        "post quantum cryptography",
+        "security"
+      ]
+    },
+    {
+      "title": "New Android drop makes it easier to multitask, share photos, and keep up with email",
+      "link": "https://arstechnica.com/gadgets/2026/12/december-android-drop-brings-expanded-theme-colors-family-link-improvements-and-more/",
+      "published": "Tue, 01 Dec 2026 19:00:41 +0000",
+      "published_parsed": "2026-12-01T19:00:41+00:00",
+      "source": "Ars Technica - Gadgets",
+      "image": null,
+      "summary": "New features are rolling out on Android starting today.",
+      "tags": [
+        "android",
+        "android 17",
+        "google",
+        "smartphones",
+        "tech"
+      ]
+    },
+    {
+      "title": "Best Buy confirms Blu-ray discs are returning to most of its stores",
+      "link": "https://arstechnica.com/gadgets/2026/12/best-buy-is-selling-blu-rays-again-because-of-growing-collector-interest/",
+      "published": "Tue, 01 Dec 2026 18:30:04 +0000",
+      "published_parsed": "2026-12-01T18:30:04+00:00",
+      "source": "Ars Technica - Gadgets",
+      "image": null,
+      "summary": "Best Buy said it would stop selling physical movie discs in 2024.",
+      "tags": [
+        "best buy",
+        "blu-ray",
+        "dvd",
+        "tech"
+      ]
+    },
     {
       "title": "Caring About Your Work in the Age of LLMs",
       "link": "https://blog.ipspace.net/2026/12/worth-reading-caring-about-your-work/?utm_source=atom_feed",

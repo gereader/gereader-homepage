@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-01T11:34:20.969153+00:00",
-  "article_count": 113,
+  "last_updated": "2026-12-02T12:17:42.388355+00:00",
+  "article_count": 112,
   "sources": [
     "Ars Technica - Gadgets",
     "Ars Technica - Tech",
@@ -34,12 +34,12 @@
     "amazon drones",
     "amazon web services",
     "android",
+    "android 17",
     "ansible",
     "ansible-course",
     "anthropic",
     "apple",
     "apple watch",
-    "apps",
     "arp",
     "ars live",
     "ars live conversations",
@@ -49,11 +49,13 @@
     "azure",
     "backblaze",
     "backup",
+    "best buy",
     "bgp",
     "big tech",
     "biz & it",
     "blockchain",
     "blog",
+    "blu-ray",
     "breaches",
     "bridging",
     "broadcom",
@@ -63,7 +65,6 @@
     "change management",
     "check-ins",
     "china",
-    "claude",
     "cloud",
     "cloud computing",
     "cloud services",
@@ -72,22 +73,19 @@
     "consumer advocacy",
     "containers",
     "content delivery networks",
-    "cruise missiles",
     "cryptocurrency",
     "cumulus linux",
-    "cursor",
     "data center",
     "data centers",
     "delivery drones",
     "design",
     "dhcp",
-    "disa stig",
     "dmvpn",
     "dns",
     "docker",
     "drone boats",
-    "drone strikes",
     "drones",
+    "dvd",
     "eigrp",
     "email",
     "espionage",
@@ -107,8 +105,10 @@
     "grok bot",
     "grok build",
     "hacking",
+    "hewlett packard enterprise",
     "high availability",
     "history",
+    "hpe",
     "humanoid robots",
     "independent browser engine",
     "inference",
@@ -127,8 +127,10 @@
     "kindle oasis",
     "kindle paperwhite",
     "kremlin",
+    "l3harris",
     "ladybird",
     "lan",
+    "lattices",
     "lawsuit",
     "linux",
     "lisp",
@@ -137,9 +139,6 @@
     "malware",
     "microsoft",
     "microsoft outage",
-    "microsoft windows server 2028 public preview",
-    "military drones",
-    "missiles",
     "monitors",
     "motorola",
     "mpls",
@@ -148,11 +147,11 @@
     "ms365",
     "mtu",
     "nat",
+    "national airspace system",
     "navigation blog",
     "netbox",
     "netconf",
     "netdevops",
-    "netflix",
     "netlab",
     "network",
     "network assessment",
@@ -177,6 +176,8 @@
     "pixel 9a",
     "podcast",
     "policy",
+    "post quantum cryptography",
+    "printers",
     "privacy",
     "prompts",
     "proton",
@@ -192,7 +193,6 @@
     "russian invasion of ukraine",
     "russian war on ukraine",
     "san",
-    "science",
     "sd-wan",
     "sdn",
     "sea drones",
@@ -205,15 +205,9 @@
     "snmp",
     "software",
     "software gone wild",
-    "spacex starlink",
-    "spacex starshield",
     "sr-mpls",
     "srv6",
     "ssh",
-    "starlink",
-    "starshield",
-    "streaming",
-    "supply chain attacks",
     "surveillance pricing",
     "switching",
     "tcp",
@@ -227,7 +221,6 @@
     "training",
     "uefi",
     "ukraine",
-    "ukraine starlink",
     "ukraine war",
     "uncrewed surface vessels",
     "usa-iran war",
@@ -241,11 +234,109 @@
     "wan",
     "watering hole attack",
     "windows",
-    "windows server 2028",
     "worth reading",
+    "xerox",
     "zerodays"
   ],
   "articles": [
+    {
+      "title": "Amazing: Running Linux in Your Browser",
+      "link": "https://blog.ipspace.net/2026/12/worth-reading-linux-in-browser/?utm_source=atom_feed",
+      "published": "2026-12-02T08:01:00+01:00",
+      "published_parsed": "2026-12-02T08:01:00+01:00",
+      "source": "ipSpace Blog",
+      "image": null,
+      "summary": "Julien Dhaille pointed me to an awesome project: A real Linux kernel, compiled to WebAssembly , so it can run in a web browser. Open unkernel.dev and you’ll have a running Linux desktop in a few seconds. It’s obviously “a bit” slow, but it was responsive enough for small experiments on my MacBook...",
+      "tags": [
+        "networking",
+        "worth reading"
+      ]
+    },
+    {
+      "title": "FAA's root cause analysis of nationwide ground stop may neglect bigger problem",
+      "link": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/",
+      "published": "Tue, 01 Dec 2026 22:51:08 +0000",
+      "published_parsed": "2026-12-01T22:51:08+00:00",
+      "source": "Ars Technica - Gadgets",
+      "image": null,
+      "summary": "The FAA head flagged a tech issue without committing to a better process.",
+      "tags": [
+        "air traffic control",
+        "air travel",
+        "airlines",
+        "faa",
+        "federal aviation administration",
+        "hewlett packard enterprise",
+        "hpe",
+        "l3harris",
+        "national airspace system",
+        "routers",
+        "tech"
+      ]
+    },
+    {
+      "title": "Xerox printers’ QR codes send UK users to Chinese porn",
+      "link": "https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/",
+      "published": "Tue, 01 Dec 2026 21:10:04 +0000",
+      "published_parsed": "2026-12-01T21:10:04+00:00",
+      "source": "Ars Technica - Gadgets",
+      "image": null,
+      "summary": "Xerox is making new QR code stickers for the affected devices in the UK.",
+      "tags": [
+        "printers",
+        "tech",
+        "xerox"
+      ]
+    },
+    {
+      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+      "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+      "published": "Tue, 01 Dec 2026 19:17:08 +0000",
+      "published_parsed": "2026-12-01T19:17:08+00:00",
+      "source": "Ars Technica - Tech",
+      "image": null,
+      "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
+      "tags": [
+        "ai",
+        "anthropic",
+        "biz & it",
+        "features",
+        "lattices",
+        "post quantum cryptography",
+        "security"
+      ]
+    },
+    {
+      "title": "New Android drop makes it easier to multitask, share photos, and keep up with email",
+      "link": "https://arstechnica.com/gadgets/2026/12/december-android-drop-brings-expanded-theme-colors-family-link-improvements-and-more/",
+      "published": "Tue, 01 Dec 2026 19:00:41 +0000",
+      "published_parsed": "2026-12-01T19:00:41+00:00",
+      "source": "Ars Technica - Gadgets",
+      "image": null,
+      "summary": "New features are rolling out on Android starting today.",
+      "tags": [
+        "android",
+        "android 17",
+        "google",
+        "smartphones",
+        "tech"
+      ]
+    },
+    {
+      "title": "Best Buy confirms Blu-ray discs are returning to most of its stores",
+      "link": "https://arstechnica.com/gadgets/2026/12/best-buy-is-selling-blu-rays-again-because-of-growing-collector-interest/",
+      "published": "Tue, 01 Dec 2026 18:30:04 +0000",
+      "published_parsed": "2026-12-01T18:30:04+00:00",
+      "source": "Ars Technica - Gadgets",
+      "image": null,
+      "summary": "Best Buy said it would stop selling physical movie discs in 2024.",
+      "tags": [
+        "best buy",
+        "blu-ray",
+        "dvd",
+        "tech"
+      ]
+    },
     {
       "title": "Caring About Your Work in the Age of LLMs",
       "link": "https://blog.ipspace.net/2026/12/worth-reading-caring-about-your-work/?utm_source=atom_feed",
@@ -261,7 +352,7 @@
       ]
     },
     {
-      "title": "VMware migration reduces Romanoff Renovations IT costs by 40 percent",
+      "title": "VMware migration reduces Romanoff Renovations' IT costs by 40 percent",
       "link": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
       "published": "Mon, 30 Nov 2026 23:29:26 +0000",
       "published_parsed": "2026-11-30T23:29:26+00:00",
@@ -327,18 +418,6 @@
         "biz & it",
         "generative ai",
         "software"
-      ]
-    },
-    {
-      "title": "⏰ Last call: 40% off training ends at midnight",
-      "link": "https://www.packetcoders.io/last-call-40-off-training-ends-at-midnight/",
-      "published": "Mon, 30 Nov 2026 15:42:45 GMT",
-      "published_parsed": "2026-11-30T15:42:45+00:00",
-      "source": "Packet Coders",
-      "image": "https://storage.ghost.io/c/49/77/497795e8-85fb-4775-848e-ee5126597212/content/images/2026/11/04-fri-27-nov-black-friday-terminal-2.png",
-      "summary": "Our Black Friday sale ends tonight (Monday 30th Nov) at midnight UK time. Just use code BLACKFRIDAY40 for 40% off: ✅ Yearly membership: £126 / $168 (normally £210 / $280) ✅ Agentic AI for Network Automation Bootcamp ✅ Network Automation Bootcamp (on-demand) ➜ Register now And if",
-      "tags": [
-        "networking"
       ]
     },
     {
@@ -778,23 +857,6 @@
       ]
     },
     {
-      "title": "Google will launch Android app verification requirement globally in January 2027",
-      "link": "https://arstechnica.com/gadgets/2026/11/google-will-launch-android-app-verification-requirement-globally-in-january-2027/",
-      "published": "Thu, 19 Nov 2026 18:00:33 +0000",
-      "published_parsed": "2026-11-19T18:00:33+00:00",
-      "source": "Ars Technica - Gadgets",
-      "image": null,
-      "summary": "Google says almost all developers have already gotten on board with verification.",
-      "tags": [
-        "android",
-        "apps",
-        "google",
-        "security",
-        "smartphones",
-        "tech"
-      ]
-    },
-    {
       "title": "How to tell a cyberattack from a plain old outage",
       "link": "https://arstechnica.com/security/2026/11/how-to-tell-a-cyberattack-from-a-plain-old-outage/",
       "published": "Thu, 19 Nov 2026 11:13:01 +0000",
@@ -820,64 +882,6 @@
       "tags": [
         "netlab",
         "networking"
-      ]
-    },
-    {
-      "title": "Ukraine blew up Putin’s bridge using relay drones to bypass Starlink limits",
-      "link": "https://arstechnica.com/gadgets/2026/11/ukraine-blew-up-putins-bridge-using-relay-drones-to-bypass-starlink-limits/",
-      "published": "Wed, 18 Nov 2026 23:10:39 +0000",
-      "published_parsed": "2026-11-18T23:10:39+00:00",
-      "source": "Ars Technica - Gadgets",
-      "image": null,
-      "summary": "Ukraine's strike used homegrown tech while adapting battlefield lessons from its adversary.",
-      "tags": [
-        "cruise missiles",
-        "drone strikes",
-        "drones",
-        "military drones",
-        "missiles",
-        "russia invasion of ukraine",
-        "russia war on ukraine",
-        "russian invasion of ukraine",
-        "russian war on ukraine",
-        "spacex starlink",
-        "spacex starshield",
-        "starlink",
-        "starshield",
-        "tech",
-        "ukraine",
-        "ukraine starlink",
-        "ukraine war"
-      ]
-    },
-    {
-      "title": "Netflix CEO admits app may bury stuff you want to watch under stuff you don’t",
-      "link": "https://arstechnica.com/gadgets/2026/11/netflix-ceo-admits-app-may-bury-stuff-you-want-to-watch-under-stuff-you-dont/",
-      "published": "Wed, 18 Nov 2026 21:29:24 +0000",
-      "published_parsed": "2026-11-18T21:29:24+00:00",
-      "source": "Ars Technica - Gadgets",
-      "image": null,
-      "summary": "CEO Ted Sarandos discusses gaps in making hit shows that streamers can find.",
-      "tags": [
-        "netflix",
-        "science",
-        "streaming",
-        "tech"
-      ]
-    },
-    {
-      "title": "Windows Server 2028 trades compatibility for out-of-the-box security",
-      "link": "https://arstechnica.com/gadgets/2026/11/windows-server-2028-public-preview-bets-on-a-security-first-approach/",
-      "published": "Wed, 18 Nov 2026 20:41:12 +0000",
-      "published_parsed": "2026-11-18T20:41:12+00:00",
-      "source": "Ars Technica - Gadgets",
-      "image": null,
-      "summary": "Hardened defaults align with DoD standards, but there may be growing pains.",
-      "tags": [
-        "disa stig",
-        "microsoft windows server 2028 public preview",
-        "tech",
-        "windows server 2028"
       ]
     },
     {
@@ -1334,24 +1338,6 @@
       "tags": [
         "ansible-course",
         "networking"
-      ]
-    },
-    {
-      "title": "Anthropic VS code extension on Cursor backdoored for nearly 12 hours",
-      "link": "https://arstechnica.com/security/2026/10/anthropic-vs-code-extension-on-cursor-backdoored-for-nearly-12-hours/",
-      "published": "Fri, 30 Oct 2026 21:09:54 +0000",
-      "published_parsed": "2026-10-30T21:09:54+00:00",
-      "source": "Ars Technica - Tech",
-      "image": null,
-      "summary": "It's still unknown how attackers got access to Anthropic's verified Cursor account.",
-      "tags": [
-        "ai",
-        "anthropic",
-        "biz & it",
-        "claude",
-        "cursor",
-        "security",
-        "supply chain attacks"
       ]
     },
     {
@@ -1878,20 +1864,6 @@
       "tags": [
         "blog",
         "networking"
-      ]
-    },
-    {
-      "title": "BGP-Free Core with SR-MPLS",
-      "link": "https://blog.ipspace.net/2026/09/sr-mpls-bgp-free/?utm_source=atom_feed",
-      "published": "2026-09-03T07:30:00+02:00",
-      "published_parsed": "2026-09-03T07:30:00+02:00",
-      "source": "ipSpace Blog",
-      "image": "https://blog.ipspace.net/2026/09/sr-mpls-fun.png",
-      "summary": "The beauty of SR-MPLS is that it’s a drop-in replacement for the traditional (LDP- or RSVP-based) MPLS control plane. For example, you could replace LDP with SR-MPLS in a network using MPLS to implement a BGP-free transport core , and it just keeps working. This scenario was the first “fun”...",
-      "tags": [
-        "netlab",
-        "networking",
-        "sr-mpls"
       ]
     }
   ]
