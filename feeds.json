@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-02T12:17:42.388355+00:00",
-  "article_count": 112,
+  "last_updated": "2026-12-03T16:20:32.066658+00:00",
+  "article_count": 111,
   "sources": [
     "Ars Technica - Gadgets",
     "Ars Technica - Tech",
@@ -33,6 +33,7 @@
     "amazon delivery drivers",
     "amazon drones",
     "amazon web services",
+    "amd",
     "android",
     "android 17",
     "ansible",
@@ -52,6 +53,7 @@
     "best buy",
     "bgp",
     "big tech",
+    "binning",
     "biz & it",
     "blockchain",
     "blog",
@@ -192,6 +194,7 @@
     "russia war on ukraine",
     "russian invasion of ukraine",
     "russian war on ukraine",
+    "ryzen 8000",
     "san",
     "sd-wan",
     "sdn",
@@ -240,6 +243,35 @@
   ],
   "articles": [
     {
+      "title": "AMD gives Ryzen 8000 lineup a second run with 7 new variants",
+      "link": "https://arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants/",
+      "published": "Thu, 03 Dec 2026 12:15:38 +0000",
+      "published_parsed": "2026-12-03T12:15:38+00:00",
+      "source": "Ars Technica - Gadgets",
+      "image": null,
+      "summary": "New chip models match old variants, with 100 MHz trimmed off the clock speed.",
+      "tags": [
+        "amd",
+        "binning",
+        "ryzen 8000",
+        "tech"
+      ]
+    },
+    {
+      "title": "Default Routes or Full BGP Table for Internet Access?",
+      "link": "https://blog.ipspace.net/2026/12/partial-or-full-internet-routing/?utm_source=atom_feed",
+      "published": "2026-12-03T08:32:00+01:00",
+      "published_parsed": "2026-12-03T08:32:00+01:00",
+      "source": "ipSpace Blog",
+      "image": null,
+      "summary": "TL&DR: Searching for information has never been easier; LLMs made the Internet search usable again. What they’ll find in search results and who’ll write the new content is a more interesting question, though 🤷🏻‍♂️ I got the following question from one of my readers (edited and shortened for...",
+      "tags": [
+        "bgp",
+        "internet",
+        "networking"
+      ]
+    },
+    {
       "title": "Amazing: Running Linux in Your Browser",
       "link": "https://blog.ipspace.net/2026/12/worth-reading-linux-in-browser/?utm_source=atom_feed",
       "published": "2026-12-02T08:01:00+01:00",
@@ -253,7 +285,7 @@
       ]
     },
     {
-      "title": "FAA's root cause analysis of nationwide ground stop may neglect bigger problem",
+      "title": "FAA's root-cause analysis of nationwide ground stop may neglect bigger problem",
       "link": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/",
       "published": "Tue, 01 Dec 2026 22:51:08 +0000",
       "published_parsed": "2026-12-01T22:51:08+00:00",
@@ -822,22 +854,6 @@
       "summary": "HPE Marketing (I’m guessing ;) decided to redirect the juniper.net domain to hpe.com . No big deal if done right. It wasn’t. The first sign of trouble was the broken community.juniper.net website, where all pages redirected to the first page of community.networking.hpe.com . Fortunately, they fixed...",
       "tags": [
         "networking"
-      ]
-    },
-    {
-      "title": "Amazon fights the Delivery Protection Act with homepage banner, in-app pop-up",
-      "link": "https://arstechnica.com/tech-policy/2026/11/amazon-takes-its-fight-against-nyc-delivery-bill-to-shoppers-with-in-app-pop-up/",
-      "published": "Thu, 19 Nov 2026 22:16:37 +0000",
-      "published_parsed": "2026-11-19T22:16:37+00:00",
-      "source": "Ars Technica - Gadgets",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/amazon-640x285.jpg",
-      "summary": "Amazon now uses its shopping platform for political purposes.",
-      "tags": [
-        "amazon",
-        "amazon delivery",
-        "amazon delivery drivers",
-        "policy",
-        "tech"
       ]
     },
     {
@@ -1839,31 +1855,6 @@
       "tags": [
         "networking",
         "worth reading"
-      ]
-    },
-    {
-      "title": "Please Help Me Follow Your Content",
-      "link": "https://blog.ipspace.net/2026/09/help-me-follow-your-content/?utm_source=atom_feed",
-      "published": "2026-09-04T07:37:00+02:00",
-      "published_parsed": "2026-09-04T07:37:00+02:00",
-      "source": "ipSpace Blog",
-      "image": null,
-      "summary": "Finding good content in the swamp of AI slop is hard, and whenever I find a blog post worth reading, I’d like to know when the author publishes the next one. For stupid reasons (like a day having only 24 hours, and me having a life), I can’t periodically scan all websites I find interesting, but...",
-      "tags": [
-        "networking"
-      ]
-    },
-    {
-      "title": "Netpicker AI Assistant: AI-Assisted Network Operations and Compliance",
-      "link": "https://www.packetcoders.io/netpicker-ai-assistant-ai-assisted-network-operations-and-compliance/",
-      "published": "Thu, 03 Sep 2026 12:27:49 GMT",
-      "published_parsed": "2026-09-03T12:27:49+00:00",
-      "source": "Packet Coders",
-      "image": "https://storage.ghost.io/c/49/77/497795e8-85fb-4775-848e-ee5126597212/content/images/2026/09/Heading--22-.png",
-      "summary": "Introduction The real value is not in asking a model how BGP works or how to configure a VLAN. It comes from connecting AI to the tools and data we already use to operate the network, including configuration backups, compliance results, CVE data, device state and automation jobs. This is",
-      "tags": [
-        "blog",
-        "networking"
       ]
     }
   ]

@@ -1,7 +1,36 @@
 {
-  "last_updated": "2026-12-02T12:17:42.353782+00:00",
-  "article_count": 2430,
+  "last_updated": "2026-12-03T16:20:32.040613+00:00",
+  "article_count": 2432,
   "articles": [
+    {
+      "title": "AMD gives Ryzen 8000 lineup a second run with 7 new variants",
+      "link": "https://arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants/",
+      "published": "Thu, 03 Dec 2026 12:15:38 +0000",
+      "published_parsed": "2026-12-03T12:15:38+00:00",
+      "source": "Ars Technica - Gadgets",
+      "image": null,
+      "summary": "New chip models match old variants, with 100 MHz trimmed off the clock speed.",
+      "tags": [
+        "amd",
+        "binning",
+        "ryzen 8000",
+        "tech"
+      ]
+    },
+    {
+      "title": "Default Routes or Full BGP Table for Internet Access?",
+      "link": "https://blog.ipspace.net/2026/12/partial-or-full-internet-routing/?utm_source=atom_feed",
+      "published": "2026-12-03T08:32:00+01:00",
+      "published_parsed": "2026-12-03T08:32:00+01:00",
+      "source": "ipSpace Blog",
+      "image": null,
+      "summary": "TL&DR: Searching for information has never been easier; LLMs made the Internet search usable again. What they’ll find in search results and who’ll write the new content is a more interesting question, though 🤷🏻‍♂️ I got the following question from one of my readers (edited and shortened for...",
+      "tags": [
+        "bgp",
+        "internet",
+        "networking"
+      ]
+    },
     {
       "title": "Amazing: Running Linux in Your Browser",
       "link": "https://blog.ipspace.net/2026/12/worth-reading-linux-in-browser/?utm_source=atom_feed",
