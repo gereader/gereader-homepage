@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T09:31:42.709546+00:00",
+  "last_updated": "2026-12-04T21:51:57.792216+00:00",
   "article_count": 112,
   "sources": [
     "Ars Technica - Gadgets",
@@ -69,7 +69,6 @@
     "cloud storage",
     "cnsa",
     "company news",
-    "consumer advocacy",
     "containers",
     "content delivery networks",
     "cryptocurrency",
@@ -89,6 +88,7 @@
     "eigrp",
     "email",
     "encryption",
+    "eric trump",
     "espionage",
     "evpn",
     "executive order 14412",
@@ -99,6 +99,7 @@
     "federal aviation administration",
     "firewall",
     "firewalls",
+    "foundation future industries",
     "generative ai",
     "gmail",
     "google",
@@ -213,7 +214,6 @@
     "sr-mpls",
     "srv6",
     "ssh",
-    "surveillance pricing",
     "switching",
     "tcp",
     "tech",
@@ -242,6 +242,25 @@
     "zerodays"
   ],
   "articles": [
+    {
+      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+      "link": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+      "published": "Fri, 04 Dec 2026 20:37:49 +0000",
+      "published_parsed": "2026-12-04T20:37:49+00:00",
+      "source": "Ars Technica - Gadgets",
+      "image": null,
+      "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
+      "tags": [
+        "ai",
+        "eric trump",
+        "foundation future industries",
+        "humanoid robots",
+        "military robots",
+        "robotics",
+        "robots",
+        "tech"
+      ]
+    },
     {
       "title": "Public: ExpertExpress Case Studies",
       "link": "https://blog.ipspace.net/2026/12/public-case-studies/?utm_source=atom_feed",
@@ -829,22 +848,6 @@
       "tags": [
         "networking",
         "worth reading"
-      ]
-    },
-    {
-      "title": "Surveillance pricing uses our personal data to make us pay more",
-      "link": "https://arstechnica.com/tech-policy/2026/11/surveillance-pricing-uses-our-personal-data-to-make-us-pay-more/",
-      "published": "Mon, 23 Nov 2026 20:11:43 +0000",
-      "published_parsed": "2026-11-23T20:11:43+00:00",
-      "source": "Ars Technica - Gadgets",
-      "image": null,
-      "summary": "Personalized pricing can mean unfair, and even biased, prices.",
-      "tags": [
-        "consumer advocacy",
-        "policy",
-        "privacy",
-        "surveillance pricing",
-        "tech"
       ]
     },
     {
