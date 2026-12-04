@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-03T16:20:32.066658+00:00",
-  "article_count": 111,
+  "last_updated": "2026-12-04T09:31:42.709546+00:00",
+  "article_count": 112,
   "sources": [
     "Ars Technica - Gadgets",
     "Ars Technica - Tech",
@@ -19,9 +19,7 @@
     "ai data centers",
     "ai drones",
     "air traffic control",
-    "air traffic controllers",
     "air travel",
-    "aircraft",
     "airlines",
     "airpods",
     "airpods max",
@@ -29,8 +27,6 @@
     "alpine",
     "amanda silver",
     "amazon",
-    "amazon delivery",
-    "amazon delivery drivers",
     "amazon drones",
     "amazon web services",
     "amd",
@@ -71,11 +67,13 @@
     "cloud computing",
     "cloud services",
     "cloud storage",
+    "cnsa",
     "company news",
     "consumer advocacy",
     "containers",
     "content delivery networks",
     "cryptocurrency",
+    "cryptography",
     "cumulus linux",
     "data center",
     "data centers",
@@ -90,8 +88,10 @@
     "dvd",
     "eigrp",
     "email",
+    "encryption",
     "espionage",
     "evpn",
+    "executive order 14412",
     "exploits",
     "faa",
     "fabric",
@@ -102,6 +102,7 @@
     "generative ai",
     "gmail",
     "google",
+    "googlebooks",
     "grapheneos",
     "gre",
     "grok bot",
@@ -132,6 +133,7 @@
     "l3harris",
     "ladybird",
     "lan",
+    "laptops",
     "lattices",
     "lawsuit",
     "linux",
@@ -141,7 +143,7 @@
     "malware",
     "microsoft",
     "microsoft outage",
-    "monitors",
+    "military robots",
     "motorola",
     "mpls",
     "mpls vpn",
@@ -150,6 +152,7 @@
     "mtu",
     "nat",
     "national airspace system",
+    "national security agency",
     "navigation blog",
     "netbox",
     "netconf",
@@ -185,7 +188,7 @@
     "proton",
     "python",
     "qos",
-    "reviews",
+    "quantum computing",
     "robotics",
     "robots",
     "routers",
@@ -200,7 +203,6 @@
     "sdn",
     "sea drones",
     "search engines",
-    "secure boot",
     "security",
     "service providers",
     "silicon valley",
@@ -215,14 +217,12 @@
     "switching",
     "tcp",
     "tech",
-    "telecommunications",
     "tesla",
     "tesla optimus",
     "tips",
     "tradertraitor",
     "traffic engineering",
     "training",
-    "uefi",
     "ukraine",
     "ukraine war",
     "uncrewed surface vessels",
@@ -242,6 +242,103 @@
     "zerodays"
   ],
   "articles": [
+    {
+      "title": "Public: ExpertExpress Case Studies",
+      "link": "https://blog.ipspace.net/2026/12/public-case-studies/?utm_source=atom_feed",
+      "published": "2026-12-04T08:04:00+01:00",
+      "published_parsed": "2026-12-04T08:04:00+01:00",
+      "source": "ipSpace Blog",
+      "image": "https://blog.ipspace.net/2026/12/chatgpt-case-studies.png",
+      "summary": "I ran online consulting sessions (ExpertExpress) years ago and compiled common scenarios into a (baker’s) dozen case studies . These case studies are now free to download with zero hassle; I hope you’ll find them useful. Explore the case studies Read more …",
+      "tags": [
+        "networking"
+      ]
+    },
+    {
+      "title": "The NSA's six steps to prepare for post-quantum cryptography",
+      "link": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
+      "published": "Thu, 03 Dec 2026 22:46:16 +0000",
+      "published_parsed": "2026-12-03T22:46:16+00:00",
+      "source": "Ars Technica - Gadgets",
+      "image": null,
+      "summary": "Preparing for quantum-safe encryption means securing today's systems.",
+      "tags": [
+        "cnsa",
+        "executive order 14412",
+        "national security agency",
+        "post quantum cryptography",
+        "security",
+        "tech"
+      ]
+    },
+    {
+      "title": "Network Validation with Python and pytest",
+      "link": "https://www.packetswitch.co.uk/network-validation-with-python-and-pytest/",
+      "published": "Thu, 03 Dec 2026 22:34:28 GMT",
+      "published_parsed": "2026-12-03T22:34:28+00:00",
+      "source": "Packet Switch",
+      "image": "https://storage.ghost.io/c/27/3a/273a3b8f-882f-4589-9659-f17410001182/content/images/2026/12/blog-banners-all-9-.png",
+      "summary": "In this post, we'll use Python and Pytest to run automated network checks, such as BGP peers and ARP entries, across multiple Juniper switches.",
+      "tags": [
+        "juniper",
+        "networking",
+        "python"
+      ]
+    },
+    {
+      "title": "Google gives Googlebook OS some much-needed attention in big December update",
+      "link": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+      "published": "Thu, 03 Dec 2026 20:01:42 +0000",
+      "published_parsed": "2026-12-03T20:01:42+00:00",
+      "source": "Ars Technica - Gadgets",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/bokc5nc7kd5i1.webp",
+      "summary": "Google is addressing several notable pain points in its new laptop OS.",
+      "tags": [
+        "android",
+        "google",
+        "googlebooks",
+        "laptops",
+        "tech"
+      ]
+    },
+    {
+      "title": "Ukraine’s robot missions and Russian war casualties both reach record highs",
+      "link": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/",
+      "published": "Thu, 03 Dec 2026 19:50:34 +0000",
+      "published_parsed": "2026-12-03T19:50:34+00:00",
+      "source": "Ars Technica - Gadgets",
+      "image": null,
+      "summary": "Ukraine quadruples-down on robots as Russia commits more human soldiers.",
+      "tags": [
+        "military robots",
+        "robots",
+        "russia invasion of ukraine",
+        "russia war on ukraine",
+        "russian invasion of ukraine",
+        "russian war on ukraine",
+        "tech",
+        "ukraine",
+        "ukraine war"
+      ]
+    },
+    {
+      "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
+      "link": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+      "published": "Thu, 03 Dec 2026 19:28:02 +0000",
+      "published_parsed": "2026-12-03T19:28:02+00:00",
+      "source": "Ars Technica - Tech",
+      "image": null,
+      "summary": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what.",
+      "tags": [
+        "biz & it",
+        "cryptography",
+        "encryption",
+        "national security agency",
+        "policy",
+        "quantum computing",
+        "security"
+      ]
+    },
     {
       "title": "AMD gives Ryzen 8000 lineup a second run with 7 new variants",
       "link": "https://arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants/",
@@ -751,36 +848,6 @@
       ]
     },
     {
-      "title": "Amazon fights Delivery Protection Act by putting stickers on its packages",
-      "link": "https://arstechnica.com/tech-policy/2026/11/amazon-fights-delivery-protection-act-by-putting-stickers-on-its-packages/",
-      "published": "Mon, 23 Nov 2026 19:38:13 +0000",
-      "published_parsed": "2026-11-23T19:38:13+00:00",
-      "source": "Ars Technica - Gadgets",
-      "image": null,
-      "summary": "Amazon now uses its packages for political purposes.",
-      "tags": [
-        "amazon",
-        "amazon delivery",
-        "amazon delivery drivers",
-        "policy",
-        "tech"
-      ]
-    },
-    {
-      "title": "Tri-screen portable monitors aren’t for the faint of heart",
-      "link": "https://arstechnica.com/gadgets/2026/11/a-triple-screen-portable-monitor-means-more-pixels-and-more-bulk/",
-      "published": "Mon, 23 Nov 2026 12:15:16 +0000",
-      "published_parsed": "2026-11-23T12:15:16+00:00",
-      "source": "Ars Technica - Gadgets",
-      "image": null,
-      "summary": "Three extra screens boost multitasking but can distract and overwhelm.",
-      "tags": [
-        "monitors",
-        "reviews",
-        "tech"
-      ]
-    },
-    {
       "title": "netlab 26.11: More Platforms, Less Ansible",
       "link": "https://blog.ipspace.net/2026/11/netlab-26-11/?utm_source=atom_feed",
       "published": "2026-11-23T08:22:00+01:00",
@@ -821,27 +888,6 @@
       "tags": [
         "network",
         "networking"
-      ]
-    },
-    {
-      "title": "US will soon announce root cause behind FAA nationwide ground stop",
-      "link": "https://arstechnica.com/gadgets/2026/11/how-faa-can-modernize-us-national-airspace-system-without-emergency-ground-stops/",
-      "published": "Fri, 20 Nov 2026 14:52:51 +0000",
-      "published_parsed": "2026-11-20T14:52:51+00:00",
-      "source": "Ars Technica - Gadgets",
-      "image": null,
-      "summary": "Former FAA insider on reducing the risks of upgrading a decades-old network.",
-      "tags": [
-        "air traffic control",
-        "air traffic controllers",
-        "air travel",
-        "aircraft",
-        "airlines",
-        "faa",
-        "federal aviation administration",
-        "routers",
-        "tech",
-        "telecommunications"
       ]
     },
     {
@@ -1261,23 +1307,6 @@
       ]
     },
     {
-      "title": "UEFI bootkit infected fully patched Windows machines. Is Microsoft to blame?",
-      "link": "https://arstechnica.com/security/2026/11/uefi-bootkit-infected-fully-patched-windows-machines-is-microsoft-to-blame/",
-      "published": "Tue, 03 Nov 2026 16:03:13 +0000",
-      "published_parsed": "2026-11-03T16:03:13+00:00",
-      "source": "Ars Technica - Tech",
-      "image": null,
-      "summary": "UEFI bootkit BlackX exploits Microsoft's lack of clarity around Secure Boot protections.",
-      "tags": [
-        "biz & it",
-        "microsoft",
-        "secure boot",
-        "security",
-        "uefi",
-        "windows"
-      ]
-    },
-    {
       "title": "Help Me Make the BGP Labs Even Better",
       "link": "https://blog.ipspace.net/2026/11/bgp-labs-further-reading/?utm_source=atom_feed",
       "published": "2026-11-03T08:24:00+01:00",
@@ -1448,19 +1477,6 @@
       "tags": [
         "firewall",
         "ise",
-        "networking"
-      ]
-    },
-    {
-      "title": "Useful Ansible Filters for Network Engineers",
-      "link": "https://www.packetswitch.co.uk/useful-ansible-filters-for-network-engineers/",
-      "published": "Mon, 26 Oct 2026 10:04:37 GMT",
-      "published_parsed": "2026-10-26T10:04:37+00:00",
-      "source": "Packet Switch",
-      "image": "https://storage.ghost.io/c/27/3a/273a3b8f-882f-4589-9659-f17410001182/content/images/2026/10/ansible-course-9-.png",
-      "summary": "Ansible has a huge number of filters, and it's impossible to cover all of them. So in this part, I want to focus on a handful that I find especially",
-      "tags": [
-        "ansible-course",
         "networking"
       ]
     },
