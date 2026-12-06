@@ -1,7 +1,33 @@
 {
-  "last_updated": "2026-12-06T08:37:16.114065+00:00",
-  "article_count": 2439,
+  "last_updated": "2026-12-06T21:39:08.788982+00:00",
+  "article_count": 2441,
   "articles": [
+    {
+      "title": "VXLAN In Data Centres",
+      "link": "https://www.packetswitch.co.uk/vxlan-in-data-centres/",
+      "published": "Sun, 06 Dec 2026 16:17:43 GMT",
+      "published_parsed": "2026-12-06T16:17:43+00:00",
+      "source": "Packet Switch",
+      "image": "https://storage.ghost.io/c/27/3a/273a3b8f-882f-4589-9659-f17410001182/content/images/2026/12/vxlan-evpn-1-.png",
+      "summary": "A spine and leaf design solves this with only two layers. The servers connect to the leaf switches, and every leaf switch connects to every spine switch.",
+      "tags": [
+        "evpn/vxlan",
+        "networking"
+      ]
+    },
+    {
+      "title": "EVPN/VXLAN Introduction",
+      "link": "https://www.packetswitch.co.uk/evpn-vxlan-introduction/",
+      "published": "Sun, 06 Dec 2026 09:42:03 GMT",
+      "published_parsed": "2026-12-06T09:42:03+00:00",
+      "source": "Packet Switch",
+      "image": "https://storage.ghost.io/c/27/3a/273a3b8f-882f-4589-9659-f17410001182/content/images/2026/12/vxlan-evpn.png",
+      "summary": "When I was learning EVPN/VXLAN, one of the most confusing parts was understanding the difference between VXLAN and EVPN, and how they work together",
+      "tags": [
+        "evpn/vxlan",
+        "networking"
+      ]
+    },
     {
       "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
       "link": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
