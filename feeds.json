@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T04:04:35.716472+00:00",
+  "last_updated": "2026-12-07T20:35:15.434469+00:00",
   "article_count": 112,
   "sources": [
     "Ars Technica - Gadgets",
@@ -18,6 +18,8 @@
     "ai",
     "ai data centers",
     "ai drones",
+    "ai music",
+    "ai slop",
     "air traffic control",
     "air travel",
     "airlines",
@@ -82,6 +84,7 @@
     "dmvpn",
     "dns",
     "docker",
+    "donald trump iran war",
     "drone boats",
     "drones",
     "dvd",
@@ -121,6 +124,8 @@
     "internet",
     "ip routing",
     "ipv6",
+    "iran",
+    "iran revolutionary guard corps",
     "is-is",
     "jason henderson",
     "javascript",
@@ -151,6 +156,7 @@
     "mpls-te",
     "ms365",
     "mtu",
+    "music",
     "nat",
     "national airspace system",
     "national security agency",
@@ -176,7 +182,6 @@
     "outages",
     "overlay networks",
     "palo alto",
-    "phonebox",
     "pixel",
     "pixel 10",
     "pixel 9a",
@@ -214,11 +219,14 @@
     "sr-mpls",
     "srv6",
     "ssh",
+    "strait of hormuz",
+    "streaming music",
     "switching",
     "tcp",
     "tech",
     "tesla",
     "tesla optimus",
+    "tidal",
     "tips",
     "tradertraitor",
     "traffic engineering",
@@ -226,6 +234,7 @@
     "ukraine",
     "ukraine war",
     "uncrewed surface vessels",
+    "us military",
     "usa-iran war",
     "vibe coding",
     "video",
@@ -242,6 +251,59 @@
     "zerodays"
   ],
   "articles": [
+    {
+      "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
+      "link": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
+      "published": "Mon, 07 Dec 2026 19:02:43 +0000",
+      "published_parsed": "2026-12-07T19:02:43+00:00",
+      "source": "Ars Technica - Gadgets",
+      "image": null,
+      "summary": "Iran posted photos and video of a beached US Saronic Corsair drone boat.",
+      "tags": [
+        "ai",
+        "donald trump iran war",
+        "drone boats",
+        "iran",
+        "iran revolutionary guard corps",
+        "sea drones",
+        "strait of hormuz",
+        "tech",
+        "uncrewed surface vessels",
+        "us military",
+        "usa-iran war"
+      ]
+    },
+    {
+      "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
+      "link": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+      "published": "Mon, 07 Dec 2026 14:27:44 +0000",
+      "published_parsed": "2026-12-07T14:27:44+00:00",
+      "source": "Ars Technica - Gadgets",
+      "image": null,
+      "summary": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen.",
+      "tags": [
+        "ai",
+        "ai music",
+        "ai slop",
+        "music",
+        "streaming music",
+        "tech",
+        "tidal"
+      ]
+    },
+    {
+      "title": "netlab 26.12: Improved Documentation, Better Error Messages",
+      "link": "https://blog.ipspace.net/2026/12/netlab-26-12/?utm_source=atom_feed",
+      "published": "2026-12-07T07:50:00+01:00",
+      "published_parsed": "2026-12-07T07:50:00+01:00",
+      "source": "ipSpace Blog",
+      "image": null,
+      "summary": "The 26.12 release is primarily a cleanup release: Most error messages include a link to the relevant documentation Platform support tables are generated from device features, guaranteeing consistency between implementation and documentation netlab reports more errors when you use a feature the...",
+      "tags": [
+        "netlab",
+        "networking"
+      ]
+    },
     {
       "title": "VXLAN In Data Centres",
       "link": "https://www.packetswitch.co.uk/vxlan-in-data-centres/",
@@ -826,41 +888,6 @@
         "hacking",
         "security",
         "zerodays"
-      ]
-    },
-    {
-      "title": "One terminal command gave my forgotten Android device a desk job",
-      "link": "https://arstechnica.com/gadgets/2026/11/one-terminal-command-gave-my-forgotten-android-device-a-desk-job/",
-      "published": "Tue, 24 Nov 2026 12:15:38 +0000",
-      "published_parsed": "2026-11-24T12:15:38+00:00",
-      "source": "Ars Technica - Gadgets",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/PhoneBox_Tablet_Home_Screen_WDHIY.jpg",
-      "summary": "The free, open source PhoneBox dashboard puts old Android screens back to work.",
-      "tags": [
-        "android",
-        "phonebox",
-        "tech"
-      ]
-    },
-    {
-      "title": "Ukraine sinks Russian warship, strikes cargo ships from Mediterranean to Baltic",
-      "link": "https://arstechnica.com/gadgets/2026/11/ukraines-sea-drones-blow-up-russian-warship-in-benghazi-operation/",
-      "published": "Tue, 24 Nov 2026 12:00:57 +0000",
-      "published_parsed": "2026-11-24T12:00:57+00:00",
-      "source": "Ars Technica - Gadgets",
-      "image": null,
-      "summary": "Russian missile corvette latest casualty as Ukraine strikes back in war at sea.",
-      "tags": [
-        "drone boats",
-        "russia invasion of ukraine",
-        "russia war on ukraine",
-        "russian invasion of ukraine",
-        "russian war on ukraine",
-        "sea drones",
-        "tech",
-        "ukraine",
-        "ukraine war",
-        "uncrewed surface vessels"
       ]
     },
     {
@@ -1858,19 +1885,6 @@
       "summary": "Every time I wrote something along the lines of NAT is not a security feature , I got the expected pushback from people defending their bad suboptimal design choices. Fortunately, rational 1 engineers no longer need to have that discussion: the NatJack website documents 2 a half-dozen attacks on...",
       "tags": [
         "nat",
-        "networking",
-        "worth reading"
-      ]
-    },
-    {
-      "title": "Worth Reading: An Interactive Introduction to the STP",
-      "link": "https://blog.ipspace.net/2026/09/worth-reading-interactive-stp-intro/?utm_source=atom_feed",
-      "published": "2026-09-08T07:55:00+02:00",
-      "published_parsed": "2026-09-08T07:55:00+02:00",
-      "source": "ipSpace Blog",
-      "image": null,
-      "summary": "I can’t even start imagining how much time Vincent Bernat spent creating his interactive introduction to the spanning tree protocol (starting with STP implemented in WebAssembly); the results are simply phenomenal (there’s also a video version for people who forgot how to read). I don’t think we’ll...",
-      "tags": [
         "networking",
         "worth reading"
       ]
