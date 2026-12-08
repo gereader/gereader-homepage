@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-07T20:35:15.434469+00:00",
-  "article_count": 112,
+  "last_updated": "2026-12-08T08:02:35.234429+00:00",
+  "article_count": 113,
   "sources": [
     "Ars Technica - Gadgets",
     "Ars Technica - Tech",
@@ -251,6 +251,20 @@
     "zerodays"
   ],
   "articles": [
+    {
+      "title": "The Unimaginable Inefficiency of Coding with Generative AI",
+      "link": "https://blog.ipspace.net/2026/12/worth-reading-inefficiency-generative-ai-coding/?utm_source=atom_feed",
+      "published": "2026-12-08T08:30:00+01:00",
+      "published_parsed": "2026-12-08T08:30:00+01:00",
+      "source": "ipSpace Blog",
+      "image": null,
+      "summary": "Gerben Wierda decided to test how well coding with AI works. He let AI create a pretty complex application (while controlling its architecture and design decisions), and documented the process in a long sequence of blog posts (links at the end of this one ). As he concluded the project, he looked...",
+      "tags": [
+        "ai",
+        "networking",
+        "worth reading"
+      ]
+    },
     {
       "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
       "link": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
