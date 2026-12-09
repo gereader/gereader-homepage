@@ -1,7 +1,59 @@
 {
-  "last_updated": "2026-12-08T08:02:35.215826+00:00",
-  "article_count": 2445,
+  "last_updated": "2026-12-09T00:33:43.489368+00:00",
+  "article_count": 2448,
   "articles": [
+    {
+      "title": "Outlook classic users will dodge a 2027 forced migration bullet",
+      "link": "https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/",
+      "published": "Tue, 08 Dec 2026 23:09:00 +0000",
+      "published_parsed": "2026-12-08T23:09:00+00:00",
+      "source": "Ars Technica - Gadgets",
+      "image": null,
+      "summary": "Microsoft hands migration control to IT administrators.",
+      "tags": [
+        "forced migration",
+        "microsoft",
+        "microsoft 365",
+        "outlook",
+        "tech"
+      ]
+    },
+    {
+      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+      "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+      "published": "Tue, 08 Dec 2026 19:44:47 +0000",
+      "published_parsed": "2026-12-08T19:44:47+00:00",
+      "source": "Ars Technica - Tech",
+      "image": null,
+      "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+      "tags": [
+        "ai",
+        "biz & it",
+        "frontier",
+        "legislation",
+        "models",
+        "policy",
+        "security"
+      ]
+    },
+    {
+      "title": "Unistellar Envision review: Smart binoculars at a stupid price",
+      "link": "https://arstechnica.com/gadgets/2026/12/unistellar-envision-review-smart-binoculars-at-a-stupid-price/",
+      "published": "Tue, 08 Dec 2026 14:12:55 +0000",
+      "published_parsed": "2026-12-08T14:12:55+00:00",
+      "source": "Ars Technica - Gadgets",
+      "image": null,
+      "summary": "These have a few neat tricks, but none are worth the price of admission.",
+      "tags": [
+        "ar",
+        "augmented reality",
+        "binoculars",
+        "reviews",
+        "stargazing",
+        "tech",
+        "unistellar envision binoculars"
+      ]
+    },
     {
       "title": "The Unimaginable Inefficiency of Coding with Generative AI",
       "link": "https://blog.ipspace.net/2026/12/worth-reading-inefficiency-generative-ai-coding/?utm_source=atom_feed",
