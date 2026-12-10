@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T04:56:07.370848+00:00",
+  "last_updated": "2026-12-10T23:48:54.490281+00:00",
   "article_count": 115,
   "sources": [
     "Ars Technica - Gadgets",
@@ -12,7 +12,6 @@
   ],
   "tags": [
     "aci",
-    "adversary in the middle",
     "agentic ai",
     "agents",
     "ai",
@@ -21,11 +20,10 @@
     "air traffic control",
     "air travel",
     "airlines",
-    "airpods",
-    "airpods max",
-    "airtag",
     "alpine",
+    "alta",
     "amazon",
+    "amazon alexa",
     "amazon web services",
     "amd",
     "android",
@@ -34,7 +32,6 @@
     "ansible-course",
     "anthropic",
     "apple",
-    "apple watch",
     "ar",
     "archival storage",
     "archives",
@@ -78,6 +75,8 @@
     "donald trump iran war",
     "drone boats",
     "dvd",
+    "dysprosium",
+    "e-waste",
     "eastman kodak",
     "eigrp",
     "encryption",
@@ -99,7 +98,6 @@
     "generative ai",
     "google",
     "googlebooks",
-    "grapheneos",
     "gre",
     "grok bot",
     "grok build",
@@ -120,7 +118,6 @@
     "javascript",
     "juniper",
     "kodak",
-    "kremlin",
     "l3harris",
     "lan",
     "laptops",
@@ -139,7 +136,6 @@
     "military robots",
     "mit",
     "models",
-    "motorola",
     "mpls",
     "mpls vpn",
     "mpls-te",
@@ -149,6 +145,8 @@
     "national airspace system",
     "national security agency",
     "navigation blog",
+    "nemesiis",
+    "neodymium-praseodymium",
     "netbox",
     "netconf",
     "netdevops",
@@ -169,9 +167,6 @@
     "overlay networks",
     "palo alto",
     "physical media",
-    "pixel",
-    "pixel 10",
-    "pixel 9a",
     "podcast",
     "policy",
     "post quantum cryptography",
@@ -214,6 +209,7 @@
     "strait of hormuz",
     "streaming music",
     "switching",
+    "syndication",
     "taskbar search",
     "tcp",
     "tech",
@@ -238,7 +234,6 @@
     "vulnerabilities",
     "vxlan",
     "wan",
-    "watering hole attack",
     "windows",
     "windows 11",
     "worth reading",
@@ -246,6 +241,69 @@
     "zerodays"
   ],
   "articles": [
+    {
+      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+      "link": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+      "published": "Thu, 10 Dec 2026 21:02:53 +0000",
+      "published_parsed": "2026-12-10T21:02:53+00:00",
+      "source": "Ars Technica - Tech",
+      "image": null,
+      "summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
+      "tags": [
+        "biz & it",
+        "nemesiis",
+        "security",
+        "vulnerabilities",
+        "windows"
+      ]
+    },
+    {
+      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+      "link": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+      "published": "Thu, 10 Dec 2026 19:48:22 +0000",
+      "published_parsed": "2026-12-10T19:48:22+00:00",
+      "source": "Ars Technica - Gadgets",
+      "image": null,
+      "summary": "Panos Panay hints at smart glasses and various form factors.",
+      "tags": [
+        "ai",
+        "amazon",
+        "amazon alexa",
+        "generative ai",
+        "tech"
+      ]
+    },
+    {
+      "title": "The US needs rare earth minerals. This startup has a cleaner way to get them.",
+      "link": "https://arstechnica.com/science/2026/12/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/",
+      "published": "Thu, 10 Dec 2026 15:15:14 +0000",
+      "published_parsed": "2026-12-10T15:15:14+00:00",
+      "source": "Ars Technica - Gadgets",
+      "image": null,
+      "summary": "Alta says it's ready to scale up e-waste process for rare earths used in magnets for consumer gadgets, weapons.",
+      "tags": [
+        "alta",
+        "dysprosium",
+        "e-waste",
+        "neodymium-praseodymium",
+        "science",
+        "syndication",
+        "tech"
+      ]
+    },
+    {
+      "title": "Worth Reading: Spanning Tree Deep Dive (Part 1)",
+      "link": "https://blog.ipspace.net/2026/12/worth-reading-stp-deep-dive/?utm_source=atom_feed",
+      "published": "2026-12-10T07:58:00+01:00",
+      "published_parsed": "2026-12-10T07:58:00+01:00",
+      "source": "ipSpace Blog",
+      "image": null,
+      "summary": "Tony Mattke wrote a wonderful (and super-long 🤷🏻‍♂️) blog post describing the intricacies of the Spanning Tree Protocol (STP) . I always tried to stay as far away from bridging and STP as possible, but for the few times I had to deal with them, I sure wish I had a resource like this. Thanks a...",
+      "tags": [
+        "networking",
+        "worth reading"
+      ]
+    },
     {
       "title": "Microsoft finally addresses years of complaints about Windows Search",
       "link": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
@@ -796,23 +854,6 @@
       ]
     },
     {
-      "title": "Apple launches its first (RED) products in three years",
-      "link": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
-      "published": "Mon, 30 Nov 2026 21:27:12 +0000",
-      "published_parsed": "2026-11-30T21:27:12+00:00",
-      "source": "Ars Technica - Gadgets",
-      "image": null,
-      "summary": "(RED) Apple products return for World AIDS day.",
-      "tags": [
-        "airpods",
-        "airpods max",
-        "airtag",
-        "apple",
-        "apple watch",
-        "tech"
-      ]
-    },
-    {
       "title": "Amazon takes another shot at productivity software, this time with AI agents",
       "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
       "published": "Mon, 30 Nov 2026 20:13:36 +0000",
@@ -828,25 +869,6 @@
         "biz & it",
         "generative ai",
         "software"
-      ]
-    },
-    {
-      "title": "After 15 months with GrapheneOS, I won't go back to stock Android",
-      "link": "https://arstechnica.com/gadgets/2026/11/after-15-months-with-grapheneos-i-wont-go-back-to-stock-android/",
-      "published": "Mon, 30 Nov 2026 12:00:18 +0000",
-      "published_parsed": "2026-11-30T12:00:18+00:00",
-      "source": "Ars Technica - Gadgets",
-      "image": null,
-      "summary": "It's not for everyone, but GrapheneOS isn't as much of a compromise as you might think.",
-      "tags": [
-        "android",
-        "features",
-        "grapheneos",
-        "motorola",
-        "pixel",
-        "pixel 10",
-        "pixel 9a",
-        "tech"
       ]
     },
     {
@@ -1272,6 +1294,7 @@
       "image": null,
       "summary": "I was reading the nice BGP Multi-Homed with Two ISPs and Two Routers scenario by Suresh Vinasiththamby - Packetswitch and thought wouldn’t it be nice if he were using netlab to build the lab , as that would give you the opportunity to build the same lab with zero hassle using non-Cisco devices....",
       "tags": [
+        "bgp",
         "networking",
         "worth reading"
       ]
@@ -1359,22 +1382,6 @@
       "tags": [
         "company news",
         "networking"
-      ]
-    },
-    {
-      "title": "Hackers exploited iOS and Android flaws to infect phones",
-      "link": "https://arstechnica.com/security/2026/11/hackers-exploited-ios-and-android-flaws-to-infect-phones/",
-      "published": "Wed, 04 Nov 2026 22:26:49 +0000",
-      "published_parsed": "2026-11-04T22:26:49+00:00",
-      "source": "Ars Technica - Tech",
-      "image": null,
-      "summary": "Researchers say group may have been Kremlin-sponsored in search of diplomatic targets.",
-      "tags": [
-        "adversary in the middle",
-        "biz & it",
-        "kremlin",
-        "security",
-        "watering hole attack"
       ]
     },
     {
@@ -1703,6 +1710,7 @@
       "image": null,
       "summary": "The concept of a BGP-free core is decades old: The network core routers (P routers in MPLS terminology) do not carry BGP routes; BGP routes are exchanged solely between network edge routers. The core routers thus cannot use the customer IP addresses in the packet forwarding process. The edge...",
       "tags": [
+        "bgp",
         "networking",
         "srv6"
       ]
@@ -1901,20 +1909,6 @@
       "tags": [
         "netlab",
         "networking"
-      ]
-    },
-    {
-      "title": "Worth Reading: NatJack",
-      "link": "https://blog.ipspace.net/2026/09/worth-reading-natjack-nat-security/?utm_source=atom_feed",
-      "published": "2026-09-11T09:02:00+02:00",
-      "published_parsed": "2026-09-11T09:02:00+02:00",
-      "source": "ipSpace Blog",
-      "image": null,
-      "summary": "Every time I wrote something along the lines of NAT is not a security feature , I got the expected pushback from people defending their bad suboptimal design choices. Fortunately, rational 1 engineers no longer need to have that discussion: the NatJack website documents 2 a half-dozen attacks on...",
-      "tags": [
-        "nat",
-        "networking",
-        "worth reading"
       ]
     }
   ]

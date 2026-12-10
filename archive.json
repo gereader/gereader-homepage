@@ -1,7 +1,70 @@
 {
-  "last_updated": "2026-12-10T04:56:07.351199+00:00",
-  "article_count": 2455,
+  "last_updated": "2026-12-10T23:48:54.454989+00:00",
+  "article_count": 2459,
   "articles": [
+    {
+      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+      "link": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+      "published": "Thu, 10 Dec 2026 21:02:53 +0000",
+      "published_parsed": "2026-12-10T21:02:53+00:00",
+      "source": "Ars Technica - Tech",
+      "image": null,
+      "summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
+      "tags": [
+        "biz & it",
+        "nemesiis",
+        "security",
+        "vulnerabilities",
+        "windows"
+      ]
+    },
+    {
+      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+      "link": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+      "published": "Thu, 10 Dec 2026 19:48:22 +0000",
+      "published_parsed": "2026-12-10T19:48:22+00:00",
+      "source": "Ars Technica - Gadgets",
+      "image": null,
+      "summary": "Panos Panay hints at smart glasses and various form factors.",
+      "tags": [
+        "ai",
+        "amazon",
+        "amazon alexa",
+        "generative ai",
+        "tech"
+      ]
+    },
+    {
+      "title": "The US needs rare earth minerals. This startup has a cleaner way to get them.",
+      "link": "https://arstechnica.com/science/2026/12/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/",
+      "published": "Thu, 10 Dec 2026 15:15:14 +0000",
+      "published_parsed": "2026-12-10T15:15:14+00:00",
+      "source": "Ars Technica - Gadgets",
+      "image": null,
+      "summary": "Alta says it's ready to scale up e-waste process for rare earths used in magnets for consumer gadgets, weapons.",
+      "tags": [
+        "alta",
+        "dysprosium",
+        "e-waste",
+        "neodymium-praseodymium",
+        "science",
+        "syndication",
+        "tech"
+      ]
+    },
+    {
+      "title": "Worth Reading: Spanning Tree Deep Dive (Part 1)",
+      "link": "https://blog.ipspace.net/2026/12/worth-reading-stp-deep-dive/?utm_source=atom_feed",
+      "published": "2026-12-10T07:58:00+01:00",
+      "published_parsed": "2026-12-10T07:58:00+01:00",
+      "source": "ipSpace Blog",
+      "image": null,
+      "summary": "Tony Mattke wrote a wonderful (and super-long 🤷🏻‍♂️) blog post describing the intricacies of the Spanning Tree Protocol (STP) . I always tried to stay as far away from bridging and STP as possible, but for the few times I had to deal with them, I sure wish I had a resource like this. Thanks a...",
+      "tags": [
+        "networking",
+        "worth reading"
+      ]
+    },
     {
       "title": "Microsoft finally addresses years of complaints about Windows Search",
       "link": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
