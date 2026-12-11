@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-10T23:48:54.490281+00:00",
-  "article_count": 115,
+  "last_updated": "2026-12-11T16:09:14.451998+00:00",
+  "article_count": 116,
   "sources": [
     "Ars Technica - Gadgets",
     "Ars Technica - Tech",
@@ -241,6 +241,33 @@
     "zerodays"
   ],
   "articles": [
+    {
+      "title": "VXLAN in Detail and Introducing EVPN",
+      "link": "https://www.packetswitch.co.uk/vxlan-in-detail-and-introducing-evpn/",
+      "published": "Fri, 11 Dec 2026 09:36:39 GMT",
+      "published_parsed": "2026-12-11T09:36:39+00:00",
+      "source": "Packet Switch",
+      "image": "https://storage.ghost.io/c/27/3a/273a3b8f-882f-4589-9659-f17410001182/content/images/2026/12/vxlan-evpn-2-.png",
+      "summary": "In this post, we will take a closer look at VXLAN and then introduce EVPN. First, we will go through the VXLAN packet format, what each part",
+      "tags": [
+        "evpn/vxlan",
+        "networking"
+      ]
+    },
+    {
+      "title": "Recap: Partial or Full Internet Routing Table",
+      "link": "https://blog.ipspace.net/2026/12/recap-partial-full-internet-routing/?utm_source=atom_feed",
+      "published": "2026-12-11T08:13:00+01:00",
+      "published_parsed": "2026-12-11T08:13:00+01:00",
+      "source": "ipSpace Blog",
+      "image": null,
+      "summary": "The Default Routes or Full BGP Table for Internet Access? blog post resulted in several highly relevant comments on LinkedIn and my blog , so I decided to summarize them (with links to original comments): As is often the case, the optimal answer depends on your hardware. If you need high-speed...",
+      "tags": [
+        "bgp",
+        "internet",
+        "networking"
+      ]
+    },
     {
       "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
       "link": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
@@ -1524,20 +1551,6 @@
       "source": "Packet Switch",
       "image": "https://storage.ghost.io/c/27/3a/273a3b8f-882f-4589-9659-f17410001182/content/images/2024/10/gp-bruteforce.png",
       "summary": "While protecting your portal with MFA generally mitigates major concerns, it’s still wise to implement as many security measures as possible.",
-      "tags": [
-        "firewall",
-        "networking",
-        "palo alto"
-      ]
-    },
-    {
-      "title": "Global Protect Internal Host Detection & Internal Gateways - Lessons Learnt",
-      "link": "https://www.packetswitch.co.uk/global-protect-internal-host-detection-internal-gateways-lessons-learnt/",
-      "published": "Tue, 27 Oct 2026 06:08:00 GMT",
-      "published_parsed": "2026-10-27T06:08:00+00:00",
-      "source": "Packet Switch",
-      "image": "https://storage.ghost.io/c/27/3a/273a3b8f-882f-4589-9659-f17410001182/content/images/2024/10/simple-edl-1-.png",
-      "summary": "However, I wanted to use the Internal Host Detection feature of GlobalProtect VPN, so that if I'm on my internal network and try to connect, it won't connect to the external gateway.",
       "tags": [
         "firewall",
         "networking",
