@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T16:09:14.451998+00:00",
+  "last_updated": "2026-12-12T09:14:15.841372+00:00",
   "article_count": 116,
   "sources": [
     "Ars Technica - Gadgets",
@@ -11,23 +11,24 @@
     "ipSpace Blog"
   ],
   "tags": [
+    "accesskit",
     "aci",
     "agentic ai",
     "agents",
     "ai",
+    "ai drones",
     "ai music",
     "ai slop",
     "air traffic control",
     "air travel",
     "airlines",
-    "alpine",
     "alta",
     "amazon",
     "amazon alexa",
+    "amazon prime air",
     "amazon web services",
     "amd",
     "android",
-    "android 17",
     "ansible",
     "ansible-course",
     "anthropic",
@@ -43,20 +44,18 @@
     "azure",
     "backblaze",
     "backup",
-    "best buy",
     "bgp",
     "binning",
     "binoculars",
     "biz & it",
     "blockchain",
     "blog",
-    "blu-ray",
     "breaches",
     "bridging",
+    "broadcom",
     "certifications",
     "chainalysis",
     "check-ins",
-    "china",
     "cloud",
     "cloud storage",
     "cnsa",
@@ -67,14 +66,16 @@
     "cumulus linux",
     "data archiving",
     "data center",
+    "delivery drones",
     "design",
     "dhcp",
+    "discord phoenix",
     "dmvpn",
     "dns",
     "docker",
     "donald trump iran war",
     "drone boats",
-    "dvd",
+    "drones",
     "dysprosium",
     "e-waste",
     "eastman kodak",
@@ -92,12 +93,15 @@
     "federal aviation administration",
     "firewall",
     "firewalls",
+    "flytrex",
     "forced migration",
     "foundation future industries",
     "frontier",
+    "garage door opener",
     "generative ai",
     "google",
     "googlebooks",
+    "gpui",
     "gre",
     "grok bot",
     "grok build",
@@ -170,6 +174,7 @@
     "podcast",
     "policy",
     "post quantum cryptography",
+    "prime air",
     "printers",
     "privacy",
     "prompts",
@@ -186,6 +191,7 @@
     "russia war on ukraine",
     "russian invasion of ukraine",
     "russian war on ukraine",
+    "rust",
     "ryzen 8000",
     "san",
     "science",
@@ -197,7 +203,7 @@
     "security update",
     "service providers",
     "silicon valley",
-    "smartphones",
+    "smart home",
     "snmp",
     "software",
     "software gone wild",
@@ -213,8 +219,6 @@
     "taskbar search",
     "tcp",
     "tech",
-    "tesla",
-    "tesla optimus",
     "tidal",
     "tips",
     "traffic engineering",
@@ -236,11 +240,81 @@
     "wan",
     "windows",
     "windows 11",
+    "wing",
     "worth reading",
     "xerox",
-    "zerodays"
+    "zerodays",
+    "zipline"
   ],
   "articles": [
+    {
+      "title": "Discord is ditching Electron for a new Rust-based client",
+      "link": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
+      "published": "Fri, 11 Dec 2026 22:24:07 +0000",
+      "published_parsed": "2026-12-11T22:24:07+00:00",
+      "source": "Ars Technica - Gadgets",
+      "image": null,
+      "summary": "Discord Phoenix promises faster load times and a smaller memory footprint.",
+      "tags": [
+        "accesskit",
+        "discord phoenix",
+        "gpui",
+        "rust",
+        "tech"
+      ]
+    },
+    {
+      "title": "VMware now requires “entitlement-verified logins” to access support articles",
+      "link": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+      "published": "Fri, 11 Dec 2026 21:21:37 +0000",
+      "published_parsed": "2026-12-11T21:21:37+00:00",
+      "source": "Ars Technica - Tech",
+      "image": null,
+      "summary": "This will boost \"platform security,\" Broadcom tells Ars.",
+      "tags": [
+        "biz & it",
+        "broadcom",
+        "vmware"
+      ]
+    },
+    {
+      "title": "Noise complaints soar as delivery drones reach more US cities, FAA data shows",
+      "link": "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/",
+      "published": "Fri, 11 Dec 2026 19:25:36 +0000",
+      "published_parsed": "2026-12-11T19:25:36+00:00",
+      "source": "Ars Technica - Gadgets",
+      "image": null,
+      "summary": "See where delivery drone noise is becoming a problem and how you can track it.",
+      "tags": [
+        "ai drones",
+        "amazon",
+        "amazon prime air",
+        "delivery drones",
+        "drones",
+        "faa",
+        "features",
+        "flytrex",
+        "prime air",
+        "tech",
+        "wing",
+        "zipline"
+      ]
+    },
+    {
+      "title": "myQ revises terms of service after seeking “irrevocable” rights to users’ footage",
+      "link": "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/",
+      "published": "Fri, 11 Dec 2026 18:41:06 +0000",
+      "published_parsed": "2026-12-11T18:41:06+00:00",
+      "source": "Ars Technica - Gadgets",
+      "image": null,
+      "summary": "Previous terms forced users to allow their footage to be used for AI training.",
+      "tags": [
+        "garage door opener",
+        "privacy",
+        "smart home",
+        "tech"
+      ]
+    },
     {
       "title": "VXLAN in Detail and Introducing EVPN",
       "link": "https://www.packetswitch.co.uk/vxlan-in-detail-and-introducing-evpn/",
@@ -319,13 +393,13 @@
       ]
     },
     {
-      "title": "Worth Reading: Spanning Tree Deep Dive (Part 1)",
+      "title": "Worth Reading: Spanning Tree Deep Dives",
       "link": "https://blog.ipspace.net/2026/12/worth-reading-stp-deep-dive/?utm_source=atom_feed",
       "published": "2026-12-10T07:58:00+01:00",
       "published_parsed": "2026-12-10T07:58:00+01:00",
       "source": "ipSpace Blog",
       "image": null,
-      "summary": "Tony Mattke wrote a wonderful (and super-long 🤷🏻‍♂️) blog post describing the intricacies of the Spanning Tree Protocol (STP) . I always tried to stay as far away from bridging and STP as possible, but for the few times I had to deal with them, I sure wish I had a resource like this. Thanks a...",
+      "summary": "Tony Mattke wrote a wonderful (and super-long 🤷🏻‍♂️) blog post describing the intricacies of the Spanning Tree Protocol (STP) , followed by another deep dive into MSTP and PVST+ . I always tried to stay as far away from bridging and STP as possible, but for the few times I had to deal with them, I...",
       "tags": [
         "networking",
         "worth reading"
@@ -802,37 +876,6 @@
       ]
     },
     {
-      "title": "New Android drop makes it easier to multitask, share photos, and keep up with email",
-      "link": "https://arstechnica.com/gadgets/2026/12/december-android-drop-brings-expanded-theme-colors-family-link-improvements-and-more/",
-      "published": "Tue, 01 Dec 2026 19:00:41 +0000",
-      "published_parsed": "2026-12-01T19:00:41+00:00",
-      "source": "Ars Technica - Gadgets",
-      "image": null,
-      "summary": "New features are rolling out on Android starting today.",
-      "tags": [
-        "android",
-        "android 17",
-        "google",
-        "smartphones",
-        "tech"
-      ]
-    },
-    {
-      "title": "Best Buy confirms Blu-ray discs are returning to most of its stores",
-      "link": "https://arstechnica.com/gadgets/2026/12/best-buy-is-selling-blu-rays-again-because-of-growing-collector-interest/",
-      "published": "Tue, 01 Dec 2026 18:30:04 +0000",
-      "published_parsed": "2026-12-01T18:30:04+00:00",
-      "source": "Ars Technica - Gadgets",
-      "image": null,
-      "summary": "Best Buy said it would stop selling physical movie discs in 2024.",
-      "tags": [
-        "best buy",
-        "blu-ray",
-        "dvd",
-        "tech"
-      ]
-    },
-    {
       "title": "Caring About Your Work in the Age of LLMs",
       "link": "https://blog.ipspace.net/2026/12/worth-reading-caring-about-your-work/?utm_source=atom_feed",
       "published": "2026-12-01T08:06:00+01:00",
@@ -859,25 +902,6 @@
         "microsoft",
         "software",
         "vmware"
-      ]
-    },
-    {
-      "title": "China’s new export rules may block US access to robotics hardware",
-      "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-      "published": "Mon, 30 Nov 2026 22:07:30 +0000",
-      "published_parsed": "2026-11-30T22:07:30+00:00",
-      "source": "Ars Technica - Gadgets",
-      "image": null,
-      "summary": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
-      "tags": [
-        "ai",
-        "china",
-        "humanoid robots",
-        "robotics",
-        "robots",
-        "tech",
-        "tesla",
-        "tesla optimus"
       ]
     },
     {
@@ -1379,23 +1403,6 @@
       "summary": "A Packet Pushers newsletter brought me a link to a fantastic CLI tool: octomon by Simon Thorpe . Not only does it look awesome for a CLI tool, but it’s also one of those things always worth having in your toolbox, because you never know when you’ll need it. Thanks a million, Ethan and Drew , for...",
       "tags": [
         "networking"
-      ]
-    },
-    {
-      "title": "Meet *sshole, the vulnerability that lets hackers SSH into Linux devices",
-      "link": "https://arstechnica.com/security/2026/11/vulnerability-allows-attackers-to-log-into-some-linux-devices-sans-password/",
-      "published": "Thu, 05 Nov 2026 23:09:36 +0000",
-      "published_parsed": "2026-11-05T23:09:36+00:00",
-      "source": "Ars Technica - Tech",
-      "image": null,
-      "summary": "Certain configurations of Alpine are affected. Other distros may be as well.",
-      "tags": [
-        "alpine",
-        "biz & it",
-        "linux",
-        "security",
-        "ssh",
-        "vulnerabilities"
       ]
     },
     {

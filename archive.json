@@ -1,7 +1,75 @@
 {
-  "last_updated": "2026-12-11T16:09:14.426289+00:00",
-  "article_count": 2461,
+  "last_updated": "2026-12-12T09:14:15.821418+00:00",
+  "article_count": 2465,
   "articles": [
+    {
+      "title": "Discord is ditching Electron for a new Rust-based client",
+      "link": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
+      "published": "Fri, 11 Dec 2026 22:24:07 +0000",
+      "published_parsed": "2026-12-11T22:24:07+00:00",
+      "source": "Ars Technica - Gadgets",
+      "image": null,
+      "summary": "Discord Phoenix promises faster load times and a smaller memory footprint.",
+      "tags": [
+        "accesskit",
+        "discord phoenix",
+        "gpui",
+        "rust",
+        "tech"
+      ]
+    },
+    {
+      "title": "VMware now requires “entitlement-verified logins” to access support articles",
+      "link": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+      "published": "Fri, 11 Dec 2026 21:21:37 +0000",
+      "published_parsed": "2026-12-11T21:21:37+00:00",
+      "source": "Ars Technica - Tech",
+      "image": null,
+      "summary": "This will boost \"platform security,\" Broadcom tells Ars.",
+      "tags": [
+        "biz & it",
+        "broadcom",
+        "vmware"
+      ]
+    },
+    {
+      "title": "Noise complaints soar as delivery drones reach more US cities, FAA data shows",
+      "link": "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/",
+      "published": "Fri, 11 Dec 2026 19:25:36 +0000",
+      "published_parsed": "2026-12-11T19:25:36+00:00",
+      "source": "Ars Technica - Gadgets",
+      "image": null,
+      "summary": "See where delivery drone noise is becoming a problem and how you can track it.",
+      "tags": [
+        "ai drones",
+        "amazon",
+        "amazon prime air",
+        "delivery drones",
+        "drones",
+        "faa",
+        "features",
+        "flytrex",
+        "prime air",
+        "tech",
+        "wing",
+        "zipline"
+      ]
+    },
+    {
+      "title": "myQ revises terms of service after seeking “irrevocable” rights to users’ footage",
+      "link": "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/",
+      "published": "Fri, 11 Dec 2026 18:41:06 +0000",
+      "published_parsed": "2026-12-11T18:41:06+00:00",
+      "source": "Ars Technica - Gadgets",
+      "image": null,
+      "summary": "Previous terms forced users to allow their footage to be used for AI training.",
+      "tags": [
+        "garage door opener",
+        "privacy",
+        "smart home",
+        "tech"
+      ]
+    },
     {
       "title": "VXLAN in Detail and Introducing EVPN",
       "link": "https://www.packetswitch.co.uk/vxlan-in-detail-and-introducing-evpn/",
