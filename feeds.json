@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-12T09:14:15.841372+00:00",
-  "article_count": 116,
+  "last_updated": "2026-12-13T05:31:14.654791+00:00",
+  "article_count": 115,
   "sources": [
     "Ars Technica - Gadgets",
     "Ars Technica - Tech",
@@ -226,6 +226,7 @@
     "ukraine",
     "ukraine war",
     "uncrewed surface vessels",
+    "unifi",
     "unistellar envision binoculars",
     "us military",
     "usa-iran war",
@@ -247,6 +248,20 @@
     "zipline"
   ],
   "articles": [
+    {
+      "title": "UniFi UTR Initial Impressions, Setup and Review",
+      "link": "https://www.packetswitch.co.uk/unifi-utr-initial-impressions-setup-and-review/",
+      "published": "Sat, 12 Dec 2026 11:38:00 GMT",
+      "published_parsed": "2026-12-12T11:38:00+00:00",
+      "source": "Packet Switch",
+      "image": "https://storage.ghost.io/c/27/3a/273a3b8f-882f-4589-9659-f17410001182/content/images/2026/04/utr-2-.png",
+      "summary": "The UTR is a small, portable router that you can take anywhere with you. It fits in your pocket. It supports both 2.4GHz and 5GHz bands and can",
+      "tags": [
+        "network",
+        "networking",
+        "unifi"
+      ]
+    },
     {
       "title": "Discord is ditching Electron for a new Rust-based client",
       "link": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
@@ -1551,20 +1566,6 @@
       ]
     },
     {
-      "title": "How to Protect GlobalProtect Portal from Brute Force Attacks?",
-      "link": "https://www.packetswitch.co.uk/how-to-protect-globalprotect-portal-from-brute-force-attack/",
-      "published": "Tue, 27 Oct 2026 09:05:00 GMT",
-      "published_parsed": "2026-10-27T09:05:00+00:00",
-      "source": "Packet Switch",
-      "image": "https://storage.ghost.io/c/27/3a/273a3b8f-882f-4589-9659-f17410001182/content/images/2024/10/gp-bruteforce.png",
-      "summary": "While protecting your portal with MFA generally mitigates major concerns, it’s still wise to implement as many security measures as possible.",
-      "tags": [
-        "firewall",
-        "networking",
-        "palo alto"
-      ]
-    },
-    {
       "title": "Public Videos: Data Center Fabric Architectures",
       "link": "https://blog.ipspace.net/2026/10/fabric-videos/?utm_source=atom_feed",
       "published": "2026-10-23T08:15:00+02:00",
@@ -1916,19 +1917,6 @@
         "netlab",
         "networking",
         "sr-mpls"
-      ]
-    },
-    {
-      "title": "Configuring Management IP Addresses to Virtual Network Devices",
-      "link": "https://blog.ipspace.net/2026/09/network-lab-management-ip/?utm_source=atom_feed",
-      "published": "2026-09-14T07:29:00+02:00",
-      "published_parsed": "2026-09-14T07:29:00+02:00",
-      "source": "ipSpace Blog",
-      "image": null,
-      "summary": "It goes without saying that if you want to configure (virtual) network devices with any semi-sane configuration mechanism 1 , the device must have a working IP address. Here’s the time-honored method 2 to assign an IP address to a virtual network device: Start the virtual machine (using a GUI) 3...",
-      "tags": [
-        "netlab",
-        "networking"
       ]
     }
   ]
