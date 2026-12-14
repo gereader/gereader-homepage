@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T22:40:33.338089+00:00",
+  "last_updated": "2026-12-14T10:31:57.176618+00:00",
   "article_count": 115,
   "sources": [
     "Ars Technica - Gadgets",
@@ -248,6 +248,19 @@
     "zipline"
   ],
   "articles": [
+    {
+      "title": "On Redistributing External OSPF Routes",
+      "link": "https://blog.ipspace.net/2026/12/ospf-redistribute-external/?utm_source=atom_feed",
+      "published": "2026-12-14T08:09:00+01:00",
+      "published_parsed": "2026-12-14T08:09:00+01:00",
+      "source": "ipSpace Blog",
+      "image": null,
+      "summary": "There must be dozens of CCIE prep documents out there explaining the nitty-gritty details of two-way route redistribution. The easiest way to get it done right with OSPF is to redistribute only internal OSPF routes into another routing protocol, as the routes originally coming from the other...",
+      "tags": [
+        "networking",
+        "ospf"
+      ]
+    },
     {
       "title": "EVPN Multihoming with ESI LAG (Type 1 and Type 4 Routes)",
       "link": "https://www.packetswitch.co.uk/evpn-multihoming-with-esi-lag-type-1-and-type-4-routes/",
@@ -1903,20 +1916,6 @@
       "tags": [
         "networking",
         "virtualization"
-      ]
-    },
-    {
-      "title": "MPLS/VPN with SR-MPLS Core",
-      "link": "https://blog.ipspace.net/2026/09/sr-mpls-vpn/?utm_source=atom_feed",
-      "published": "2026-09-15T07:45:00+02:00",
-      "published_parsed": "2026-09-15T07:45:00+02:00",
-      "source": "ipSpace Blog",
-      "image": "https://blog.ipspace.net/2026/09/sr-mpls-fun.png",
-      "summary": "As we discussed in the BGP-Free Core with SR-MPLS blog post, SR-MPLS works as a drop-in replacement for the traditional MPLS control plane. No wonder it works well (when properly implemented) with MPLS/VPN services – the second “ fun ” scenario in my ITNOG10 Segment Routing workshop . It uses the...",
-      "tags": [
-        "netlab",
-        "networking",
-        "sr-mpls"
       ]
     }
   ]
