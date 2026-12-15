@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T10:31:57.176618+00:00",
+  "last_updated": "2026-12-15T11:13:37.225797+00:00",
   "article_count": 115,
   "sources": [
     "Ars Technica - Gadgets",
@@ -48,13 +48,10 @@
     "binning",
     "binoculars",
     "biz & it",
-    "blockchain",
     "blog",
-    "breaches",
     "bridging",
     "broadcom",
     "certifications",
-    "chainalysis",
     "check-ins",
     "cloud",
     "cloud storage",
@@ -111,6 +108,7 @@
     "history",
     "hpe",
     "humanoid robots",
+    "iis",
     "inference",
     "intel",
     "internet",
@@ -137,6 +135,9 @@
     "microfilm",
     "microsoft",
     "microsoft 365",
+    "microsoft azure",
+    "microsoft cloud",
+    "microsoft365",
     "military robots",
     "mit",
     "models",
@@ -175,12 +176,12 @@
     "policy",
     "post quantum cryptography",
     "prime air",
-    "printers",
     "privacy",
     "prompts",
     "python",
     "qos",
     "quantum computing",
+    "rdagent",
     "records",
     "reviews",
     "robotics",
@@ -243,11 +244,57 @@
     "windows 11",
     "wing",
     "worth reading",
-    "xerox",
     "zerodays",
     "zipline"
   ],
   "articles": [
+    {
+      "title": "How to Use Claude Code as a Network Engineer",
+      "link": "https://blog.ipspace.net/2026/12/worth-reading-using-claude-code-network-engineer/?utm_source=atom_feed",
+      "published": "2026-12-15T07:47:00+01:00",
+      "published_parsed": "2026-12-15T07:47:00+01:00",
+      "source": "ipSpace Blog",
+      "image": null,
+      "summary": "Garrett Masters published a great article describing how he uses Claude Code in his networking labs . I’m pretty sure you can find tons of similar articles 1 , but I liked this one 2 because it’s not a hyperventilated pile of hype. The blog post includes the guardrails Garrett uses, the details of...",
+      "tags": [
+        "ai",
+        "networking",
+        "worth reading"
+      ]
+    },
+    {
+      "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+      "link": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+      "published": "Mon, 14 Dec 2026 21:38:06 +0000",
+      "published_parsed": "2026-12-14T21:38:06+00:00",
+      "source": "Ars Technica - Tech",
+      "image": null,
+      "summary": "The NemesIIS fallout is still very much in play.",
+      "tags": [
+        "biz & it",
+        "exploits",
+        "iis",
+        "nemesiis",
+        "security",
+        "vulnerabilities"
+      ]
+    },
+    {
+      "title": "A month after declaring \"Code Red,\" Microsoft suffers another outage",
+      "link": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/",
+      "published": "Mon, 14 Dec 2026 19:47:27 +0000",
+      "published_parsed": "2026-12-14T19:47:27+00:00",
+      "source": "Ars Technica - Gadgets",
+      "image": null,
+      "summary": "Tooling and permissions issues led to a delay in automated recovery.",
+      "tags": [
+        "microsoft azure",
+        "microsoft cloud",
+        "microsoft365",
+        "rdagent",
+        "tech"
+      ]
+    },
     {
       "title": "On Redistributing External OSPF Routes",
       "link": "https://blog.ipspace.net/2026/12/ospf-redistribute-external/?utm_source=atom_feed",
@@ -885,20 +932,6 @@
       ]
     },
     {
-      "title": "Xerox printers’ QR codes send UK users to Chinese porn",
-      "link": "https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/",
-      "published": "Tue, 01 Dec 2026 21:10:04 +0000",
-      "published_parsed": "2026-12-01T21:10:04+00:00",
-      "source": "Ars Technica - Gadgets",
-      "image": null,
-      "summary": "Xerox is making new QR code stickers for the affected devices in the UK.",
-      "tags": [
-        "printers",
-        "tech",
-        "xerox"
-      ]
-    },
-    {
       "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
       "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
       "published": "Tue, 01 Dec 2026 19:17:08 +0000",
@@ -1418,23 +1451,6 @@
       ]
     },
     {
-      "title": "Chainalysis says hackers stole credentials and tokens for all of its customers",
-      "link": "https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/",
-      "published": "Fri, 06 Nov 2026 20:56:41 +0000",
-      "published_parsed": "2026-11-06T20:56:41+00:00",
-      "source": "Ars Technica - Tech",
-      "image": null,
-      "summary": "Company said a \"multifront cyberattack\" included AI agents and an on-path data snatch.",
-      "tags": [
-        "biz & it",
-        "blockchain",
-        "breaches",
-        "chainalysis",
-        "hacking",
-        "security"
-      ]
-    },
-    {
       "title": "Worth Having: Octomon",
       "link": "https://blog.ipspace.net/2026/11/octomon/?utm_source=atom_feed",
       "published": "2026-11-06T08:05:00+01:00",
@@ -1903,19 +1919,6 @@
       "tags": [
         "netlab",
         "networking"
-      ]
-    },
-    {
-      "title": "How vagrant-libvirt Plugin Deals with Duplicate Subnets",
-      "link": "https://blog.ipspace.net/2026/09/vagrant-libvirt-duplicate-subnets/?utm_source=atom_feed",
-      "published": "2026-09-16T08:27:00+02:00",
-      "published_parsed": "2026-09-16T08:27:00+02:00",
-      "source": "ipSpace Blog",
-      "image": null,
-      "summary": "TL&DR: Badly. The vagrant-libvirt plugin mysteriously crashes when an existing virtual network (with a different libvirt name) uses the same IP subnet as the desired management network. Background: netlab is using the vagrant-libvirt plugin to manage libvirt/KVM virtual machines with Vagrant . As I...",
-      "tags": [
-        "networking",
-        "virtualization"
       ]
     }
   ]
