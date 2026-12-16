@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-16T06:55:09.140750+00:00",
-  "article_count": 115,
+  "last_updated": "2026-12-16T17:49:40.536307+00:00",
+  "article_count": 116,
   "sources": [
     "Ars Technica - Gadgets",
     "Ars Technica - Tech",
@@ -27,7 +27,6 @@
     "amazon alexa",
     "amazon prime air",
     "amazon web services",
-    "amd",
     "android",
     "ansible",
     "ansible-course",
@@ -45,7 +44,6 @@
     "backblaze",
     "backup",
     "bgp",
-    "binning",
     "binoculars",
     "biz & it",
     "blog",
@@ -53,6 +51,7 @@
     "broadcom",
     "certifications",
     "check-ins",
+    "chips",
     "cloud",
     "cloud storage",
     "cnsa",
@@ -94,6 +93,7 @@
     "forced migration",
     "foundation future industries",
     "frontier",
+    "g20 summit",
     "garage door opener",
     "generative ai",
     "google",
@@ -190,7 +190,6 @@
     "russian invasion of ukraine",
     "russian war on ukraine",
     "rust",
-    "ryzen 8000",
     "san",
     "science",
     "sd-wan",
@@ -247,10 +246,42 @@
     "windows 11",
     "wing",
     "worth reading",
+    "xi xinping",
     "zerodays",
     "zipline"
   ],
   "articles": [
+    {
+      "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+      "link": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+      "published": "Wed, 16 Dec 2026 15:14:56 +0000",
+      "published_parsed": "2026-12-16T15:14:56+00:00",
+      "source": "Ars Technica - Gadgets",
+      "image": null,
+      "summary": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
+      "tags": [
+        "chips",
+        "g20 summit",
+        "policy",
+        "syndication",
+        "tech",
+        "xi xinping"
+      ]
+    },
+    {
+      "title": "Redistributing OSPFv3 External Routes into RIPng on Cisco IOS",
+      "link": "https://blog.ipspace.net/2026/12/cisco-ios-xe-ripng-ospf-externals/?utm_source=atom_feed",
+      "published": "2026-12-16T08:33:00+01:00",
+      "published_parsed": "2026-12-16T08:33:00+01:00",
+      "source": "ipSpace Blog",
+      "image": null,
+      "summary": "It seems like every time I test a slightly unusual combination of device features, some implementation quirk (I should have known about in retrospect) inevitably trips me up. This time, Cisco IOS failed to redistribute OSPFv3 external routes into RIPng. The Background While I was testing which...",
+      "tags": [
+        "netlab",
+        "networking",
+        "ospf"
+      ]
+    },
     {
       "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
       "link": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
@@ -905,21 +936,6 @@
         "policy",
         "quantum computing",
         "security"
-      ]
-    },
-    {
-      "title": "AMD gives Ryzen 8000 lineup a second run with 7 new variants",
-      "link": "https://arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants/",
-      "published": "Thu, 03 Dec 2026 12:15:38 +0000",
-      "published_parsed": "2026-12-03T12:15:38+00:00",
-      "source": "Ars Technica - Gadgets",
-      "image": null,
-      "summary": "New chip models match old variants, with 100 MHz trimmed off the clock speed.",
-      "tags": [
-        "amd",
-        "binning",
-        "ryzen 8000",
-        "tech"
       ]
     },
     {
