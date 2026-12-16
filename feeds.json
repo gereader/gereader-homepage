@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15T11:13:37.225797+00:00",
+  "last_updated": "2026-12-16T06:55:09.140750+00:00",
   "article_count": 115,
   "sources": [
     "Ars Technica - Gadgets",
@@ -16,12 +16,12 @@
     "agentic ai",
     "agents",
     "ai",
+    "ai data centers",
     "ai drones",
     "ai music",
+    "ai scraping",
+    "ai servers",
     "ai slop",
-    "air traffic control",
-    "air travel",
-    "airlines",
     "alta",
     "amazon",
     "amazon alexa",
@@ -63,6 +63,7 @@
     "cumulus linux",
     "data archiving",
     "data center",
+    "data centers",
     "delivery drones",
     "design",
     "dhcp",
@@ -87,7 +88,6 @@
     "faa",
     "fabric",
     "features",
-    "federal aviation administration",
     "firewall",
     "firewalls",
     "flytrex",
@@ -103,10 +103,9 @@
     "grok bot",
     "grok build",
     "hacking",
-    "hewlett packard enterprise",
+    "hardware cost",
     "high availability",
     "history",
-    "hpe",
     "humanoid robots",
     "iis",
     "inference",
@@ -120,7 +119,6 @@
     "javascript",
     "juniper",
     "kodak",
-    "l3harris",
     "lan",
     "laptops",
     "lattices",
@@ -147,7 +145,6 @@
     "mtu",
     "music",
     "nat",
-    "national airspace system",
     "national security agency",
     "navigation blog",
     "nemesiis",
@@ -160,6 +157,7 @@
     "network automation",
     "network management",
     "network observability",
+    "network security",
     "networking",
     "networking fundamentals",
     "nfv",
@@ -186,7 +184,6 @@
     "reviews",
     "robotics",
     "robots",
-    "routers",
     "russia",
     "russia invasion of ukraine",
     "russia war on ukraine",
@@ -202,6 +199,7 @@
     "search bar",
     "security",
     "security update",
+    "servers",
     "service providers",
     "silicon valley",
     "smart home",
@@ -240,6 +238,11 @@
     "vulnerabilities",
     "vxlan",
     "wan",
+    "web servers",
+    "wikimedia",
+    "wikimedia enterprise",
+    "wikimedia foundation",
+    "wikipedia",
     "windows",
     "windows 11",
     "wing",
@@ -248,6 +251,43 @@
     "zipline"
   ],
   "articles": [
+    {
+      "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+      "link": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+      "published": "Tue, 15 Dec 2026 18:49:20 +0000",
+      "published_parsed": "2026-12-15T18:49:20+00:00",
+      "source": "Ars Technica - Gadgets",
+      "image": null,
+      "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
+      "tags": [
+        "ai",
+        "ai data centers",
+        "ai scraping",
+        "ai servers",
+        "data centers",
+        "hardware cost",
+        "servers",
+        "tech",
+        "web servers",
+        "wikimedia",
+        "wikimedia enterprise",
+        "wikimedia foundation",
+        "wikipedia"
+      ]
+    },
+    {
+      "title": "CWE vs. CVE vs. KEV: What&#8217;s the Difference?",
+      "link": "https://www.netbrain.com/blog/cwe-vs-cve-vs-kev/",
+      "published": "2026-12-15T16:33:45Z",
+      "published_parsed": "2026-12-15T16:33:45+00:00",
+      "source": "NetBrain Blog",
+      "image": null,
+      "summary": "Key Takeaways CWE, CVE, and KEV follow one problem from root cause to active attack. CWE names the design or coding error, CVE gives each disclosed flaw an ID, and...",
+      "tags": [
+        "network security",
+        "networking"
+      ]
+    },
     {
       "title": "How to Use Claude Code as a Network Engineer",
       "link": "https://blog.ipspace.net/2026/12/worth-reading-using-claude-code-network-engineer/?utm_source=atom_feed",
@@ -907,28 +947,6 @@
       "tags": [
         "networking",
         "worth reading"
-      ]
-    },
-    {
-      "title": "FAA's root-cause analysis of nationwide ground stop may neglect bigger problem",
-      "link": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/",
-      "published": "Tue, 01 Dec 2026 22:51:08 +0000",
-      "published_parsed": "2026-12-01T22:51:08+00:00",
-      "source": "Ars Technica - Gadgets",
-      "image": null,
-      "summary": "The FAA head flagged a tech issue without committing to a better process.",
-      "tags": [
-        "air traffic control",
-        "air travel",
-        "airlines",
-        "faa",
-        "federal aviation administration",
-        "hewlett packard enterprise",
-        "hpe",
-        "l3harris",
-        "national airspace system",
-        "routers",
-        "tech"
       ]
     },
     {
@@ -1903,19 +1921,6 @@
       "source": "ipSpace Blog",
       "image": null,
       "summary": "netlab release 26.09 brings more network services goodies: The services module supports Syslog clients and servers . DNS and Syslog are implemented on most supported platforms. Other new features include: The new netmiko device configuration mode for virtual machines Generic prefix sets that...",
-      "tags": [
-        "netlab",
-        "networking"
-      ]
-    },
-    {
-      "title": "Sunsetting netlab Vagrant/libvirt provider",
-      "link": "https://blog.ipspace.net/2026/09/sunsetting-vagrant-libvirt/?utm_source=atom_feed",
-      "published": "2026-09-17T07:51:00+02:00",
-      "published_parsed": "2026-09-17T07:51:00+02:00",
-      "source": "ipSpace Blog",
-      "image": null,
-      "summary": "When I started the netlab project , Vagrant was the go-to tool if you wanted to build a virtual environment described in a text configuration file (an idea popularized as infrastructure-as-code ). It wasn’t ideal for what we were doing, but a tool rarely does a great job when used far away from its...",
       "tags": [
         "netlab",
         "networking"

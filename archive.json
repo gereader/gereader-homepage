@@ -1,7 +1,44 @@
 {
-  "last_updated": "2026-12-15T11:13:37.200553+00:00",
-  "article_count": 2470,
+  "last_updated": "2026-12-16T06:55:09.116898+00:00",
+  "article_count": 2472,
   "articles": [
+    {
+      "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+      "link": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+      "published": "Tue, 15 Dec 2026 18:49:20 +0000",
+      "published_parsed": "2026-12-15T18:49:20+00:00",
+      "source": "Ars Technica - Gadgets",
+      "image": null,
+      "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
+      "tags": [
+        "ai",
+        "ai data centers",
+        "ai scraping",
+        "ai servers",
+        "data centers",
+        "hardware cost",
+        "servers",
+        "tech",
+        "web servers",
+        "wikimedia",
+        "wikimedia enterprise",
+        "wikimedia foundation",
+        "wikipedia"
+      ]
+    },
+    {
+      "title": "CWE vs. CVE vs. KEV: What&#8217;s the Difference?",
+      "link": "https://www.netbrain.com/blog/cwe-vs-cve-vs-kev/",
+      "published": "2026-12-15T16:33:45Z",
+      "published_parsed": "2026-12-15T16:33:45+00:00",
+      "source": "NetBrain Blog",
+      "image": null,
+      "summary": "Key Takeaways CWE, CVE, and KEV follow one problem from root cause to active attack. CWE names the design or coding error, CVE gives each disclosed flaw an ID, and...",
+      "tags": [
+        "network security",
+        "networking"
+      ]
+    },
     {
       "title": "How to Use Claude Code as a Network Engineer",
       "link": "https://blog.ipspace.net/2026/12/worth-reading-using-claude-code-network-engineer/?utm_source=atom_feed",
