@@ -1,7 +1,19 @@
 {
-  "last_updated": "2026-12-17T06:56:35.194275+00:00",
-  "article_count": 2476,
+  "last_updated": "2026-12-17T14:04:34.905825+00:00",
+  "article_count": 2477,
   "articles": [
+    {
+      "title": "New BGP Landing Page",
+      "link": "https://blog.ipspace.net/2026/12/bgp-landing-page/?utm_source=atom_feed",
+      "published": "2026-12-17T08:04:00+01:00",
+      "published_parsed": "2026-12-17T08:04:00+01:00",
+      "source": "ipSpace Blog",
+      "image": null,
+      "summary": "Over the years, I wrote over ~380 blog posts about BGP. Finding anything in that pile of content was Mission Impossible (OK, you could have asked AI these days what blog.ipspace.net says about X). I knew I’d have to organize them one day, but kept postponing it for years until Claude Code got to...",
+      "tags": [
+        "networking"
+      ]
+    },
     {
       "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
       "link": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
