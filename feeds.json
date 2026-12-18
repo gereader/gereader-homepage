@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T13:41:27.256868+00:00",
+  "last_updated": "2026-12-18T18:40:53.196056+00:00",
   "article_count": 118,
   "sources": [
     "Ars Technica - Gadgets",
@@ -77,8 +77,10 @@
     "e-bike",
     "e-waste",
     "eastman kodak",
+    "ecommerce",
     "eigrp",
     "encryption",
+    "ergonomics",
     "espionage",
     "evpn",
     "evpn/vxlan",
@@ -90,7 +92,8 @@
     "firewall",
     "firewalls",
     "flytrex",
-    "forced migration",
+    "foldables",
+    "fraud",
     "frontier",
     "g20 summit",
     "garage door opener",
@@ -122,7 +125,6 @@
     "lawsuit",
     "legislation",
     "lg",
-    "linux",
     "lisp",
     "llms",
     "load balancing",
@@ -133,7 +135,6 @@
     "microfilm",
     "micron",
     "microsoft",
-    "microsoft 365",
     "microsoft azure",
     "microsoft cloud",
     "microsoft365",
@@ -165,12 +166,11 @@
     "nsx",
     "openai",
     "openflow",
-    "openssh",
     "ospf",
     "outages",
-    "outlook",
     "overlay networks",
     "palo alto",
+    "payment cards",
     "physical media",
     "podcast",
     "policy",
@@ -202,14 +202,15 @@
     "servers",
     "service providers",
     "silicon valley",
+    "skimmers",
     "smart home",
+    "smartphones",
     "snmp",
     "software",
     "software gone wild",
     "spotify",
     "sr-mpls",
     "srv6",
-    "ssh",
     "switching",
     "syndication",
     "taskbar search",
@@ -249,6 +250,41 @@
     "zipline"
   ],
   "articles": [
+    {
+      "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+      "link": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+      "published": "Fri, 18 Dec 2026 17:23:52 +0000",
+      "published_parsed": "2026-12-18T17:23:52+00:00",
+      "source": "Ars Technica - Tech",
+      "image": null,
+      "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
+      "tags": [
+        "biz & it",
+        "ecommerce",
+        "fraud",
+        "payment cards",
+        "security",
+        "skimmers"
+      ]
+    },
+    {
+      "title": "Smartphones have been two-handed devices for years—wide foldables make it official",
+      "link": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/",
+      "published": "Fri, 18 Dec 2026 15:47:52 +0000",
+      "published_parsed": "2026-12-18T15:47:52+00:00",
+      "source": "Ars Technica - Gadgets",
+      "image": null,
+      "summary": "Is one-handed use obsolete?",
+      "tags": [
+        "apple",
+        "ergonomics",
+        "features",
+        "foldables",
+        "samsung",
+        "smartphones",
+        "tech"
+      ]
+    },
     {
       "title": "netlab 26.13: EVPN on cRPD, LAG on FortiOS, Better Error Messages",
       "link": "https://blog.ipspace.net/2026/12/netlab-26-13/?utm_source=atom_feed",
@@ -830,22 +866,6 @@
       "tags": [
         "company news",
         "networking"
-      ]
-    },
-    {
-      "title": "Outlook classic users will dodge a 2027 forced migration bullet",
-      "link": "https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/",
-      "published": "Tue, 08 Dec 2026 23:09:00 +0000",
-      "published_parsed": "2026-12-08T23:09:00+00:00",
-      "source": "Ars Technica - Gadgets",
-      "image": null,
-      "summary": "Microsoft hands migration control to IT administrators.",
-      "tags": [
-        "forced migration",
-        "microsoft",
-        "microsoft 365",
-        "outlook",
-        "tech"
       ]
     },
     {
@@ -1451,22 +1471,6 @@
         "privacy",
         "security",
         "vibe coding"
-      ]
-    },
-    {
-      "title": "Vulnerability that lets hackers SSH into Linux devices is under active exploitation",
-      "link": "https://arstechnica.com/security/2026/11/vulnerability-that-lets-hackers-ssh-into-linux-devices-is-under-active-exploitation/",
-      "published": "Mon, 09 Nov 2026 19:41:34 +0000",
-      "published_parsed": "2026-11-09T19:41:34+00:00",
-      "source": "Ars Technica - Tech",
-      "image": null,
-      "summary": "\"*sshole\" poses a serious threat to Internet security.",
-      "tags": [
-        "biz & it",
-        "linux",
-        "openssh",
-        "security",
-        "ssh"
       ]
     },
     {
