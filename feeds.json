@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T18:40:53.196056+00:00",
+  "last_updated": "2026-12-19T01:55:59.946844+00:00",
   "article_count": 118,
   "sources": [
     "Ars Technica - Gadgets",
@@ -62,6 +62,7 @@
     "content delivery networks",
     "cryptography",
     "cumulus linux",
+    "cve-2026-142748",
     "data archiving",
     "data center",
     "data centers",
@@ -103,7 +104,6 @@
     "gpui",
     "gre",
     "grok bot",
-    "grok build",
     "hacking",
     "hardware cost",
     "high availability",
@@ -145,7 +145,6 @@
     "mpls vpn",
     "mpls-te",
     "mtu",
-    "music",
     "nat",
     "national security agency",
     "navigation blog",
@@ -171,6 +170,7 @@
     "overlay networks",
     "palo alto",
     "payment cards",
+    "pbs",
     "physical media",
     "podcast",
     "policy",
@@ -182,7 +182,6 @@
     "qos",
     "quantum computing",
     "rdagent",
-    "records",
     "reviews",
     "rog ally",
     "russia",
@@ -208,7 +207,6 @@
     "snmp",
     "software",
     "software gone wild",
-    "spotify",
     "sr-mpls",
     "srv6",
     "switching",
@@ -222,11 +220,10 @@
     "traffic engineering",
     "training",
     "tvs",
+    "u.s. state department",
     "ukraine war",
     "unifi",
-    "vibe coding",
     "video",
-    "vinyl",
     "virtualization",
     "vmware",
     "vpn",
@@ -250,6 +247,40 @@
     "zipline"
   ],
   "articles": [
+    {
+      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+      "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+      "published": "Fri, 18 Dec 2026 22:55:08 +0000",
+      "published_parsed": "2026-12-18T22:55:08+00:00",
+      "source": "Ars Technica - Tech",
+      "image": null,
+      "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+      "tags": [
+        "biz & it",
+        "cloud",
+        "cloud storage",
+        "data center",
+        "pbs"
+      ]
+    },
+    {
+      "title": "State Department takes systems offline amid cybersecurity investigation",
+      "link": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
+      "published": "Fri, 18 Dec 2026 20:48:59 +0000",
+      "published_parsed": "2026-12-18T20:48:59+00:00",
+      "source": "Ars Technica - Gadgets",
+      "image": null,
+      "summary": "The shutdown comes amid active exploitation of a critical Windows flaw.",
+      "tags": [
+        "cve-2026-142748",
+        "microsoft",
+        "nemesiis",
+        "security",
+        "tech",
+        "u.s. state department",
+        "windows"
+      ]
+    },
     {
       "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
       "link": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
@@ -823,23 +854,6 @@
         "microfilm",
         "physical media",
         "tech"
-      ]
-    },
-    {
-      "title": "Vinyl in 2026: The state of an unlikely music-industry survivor",
-      "link": "https://arstechnica.com/gadgets/2026/12/vinyl-in-2026-the-state-of-an-unlikely-music-industry-survivor/",
-      "published": "Wed, 09 Dec 2026 12:00:04 +0000",
-      "published_parsed": "2026-12-09T12:00:04+00:00",
-      "source": "Ars Technica - Gadgets",
-      "image": null,
-      "summary": "And what do you need if you want to join in on the fun?",
-      "tags": [
-        "features",
-        "music",
-        "records",
-        "spotify",
-        "tech",
-        "vinyl"
       ]
     },
     {
@@ -1454,23 +1468,6 @@
       "tags": [
         "automation",
         "networking"
-      ]
-    },
-    {
-      "title": "Grok Build coding agent leaks oodles of confidential info, some belonging to SpaceXSI",
-      "link": "https://arstechnica.com/security/2026/11/grok-build-coding-agent-leaks-oodles-of-confidential-info-some-belonging-to-spacexsi/",
-      "published": "Tue, 10 Nov 2026 21:12:59 +0000",
-      "published_parsed": "2026-11-10T21:12:59+00:00",
-      "source": "Ars Technica - Tech",
-      "image": null,
-      "summary": "Researcher finds 35,000 Grok Build apps wide open to anyone who looked for them.",
-      "tags": [
-        "ai",
-        "biz & it",
-        "grok build",
-        "privacy",
-        "security",
-        "vibe coding"
       ]
     },
     {
