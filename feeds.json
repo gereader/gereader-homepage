@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T13:05:38.556651+00:00",
+  "last_updated": "2026-12-20T18:11:20.030422+00:00",
   "article_count": 117,
   "sources": [
     "Ars Technica - Gadgets",
@@ -41,6 +41,7 @@
     "backblaze",
     "backup",
     "benchmarks",
+    "bfd",
     "bgp",
     "biz & it",
     "blog",
@@ -1167,6 +1168,7 @@
       "image": null,
       "summary": "A friend of mine sent me an email with a weird observation: In the last year, I’ve seen a number of networks configure BFD on their iBGP sessions with very aggressive timers, including a network with 300 msec BFD timers (900 msec holddown). There might be reasons to run BFD on iBGP sessions instead...",
       "tags": [
+        "bfd",
         "bgp",
         "networking"
       ]
