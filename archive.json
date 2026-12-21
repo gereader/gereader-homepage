@@ -1,7 +1,20 @@
 {
-  "last_updated": "2026-12-21T01:53:19.938849+00:00",
-  "article_count": 2487,
+  "last_updated": "2026-12-21T16:42:19.597783+00:00",
+  "article_count": 2488,
   "articles": [
+    {
+      "title": "FRRouting Waits a Second Before Processing OSPFv2 External Routes",
+      "link": "https://blog.ipspace.net/2026/12/frr-ospf-external-delay/?utm_source=atom_feed",
+      "published": "2026-12-21T08:15:00+01:00",
+      "published_parsed": "2026-12-21T08:15:00+01:00",
+      "source": "ipSpace Blog",
+      "image": null,
+      "summary": "Here’s another “too crazy to be true” story, this time involving OSPFv2-to-RIPv2 redistribution. It all started innocently enough. While modifying the “import routes into RIP” integration test to check for external OSPF routes in RIP , I thought I could skip the wait period for the external routes....",
+      "tags": [
+        "networking",
+        "ospf"
+      ]
+    },
     {
       "title": "PBS station learned “important lessons” after losing access to 50TB of data",
       "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
