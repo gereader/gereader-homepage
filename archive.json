@@ -1,7 +1,19 @@
 {
-  "last_updated": "2026-12-22T00:10:54.093892+00:00",
-  "article_count": 2490,
+  "last_updated": "2026-12-22T07:22:15.377614+00:00",
+  "article_count": 2491,
   "articles": [
+    {
+      "title": "Public Videos: NETCONF",
+      "link": "https://blog.ipspace.net/2026/12/netconf-videos/?utm_source=atom_feed",
+      "published": "2026-12-22T07:54:00+01:00",
+      "published_parsed": "2026-12-22T07:54:00+01:00",
+      "source": "ipSpace Blog",
+      "image": "https://blog.ipspace.net/2026/12/chatgpt-netconf.png",
+      "summary": "Santa dropped by a few days early (aka: Ivan is disappearing until January) and brought a weird gift: NETCONF videos are public. I’ll leave it up to you to decide whether that’s a lovely gift or a lump of coal 😇😁. Explore the videos",
+      "tags": [
+        "networking"
+      ]
+    },
     {
       "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
       "link": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
