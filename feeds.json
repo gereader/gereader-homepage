@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T16:42:19.629436+00:00",
+  "last_updated": "2026-12-22T00:10:54.119338+00:00",
   "article_count": 117,
   "sources": [
     "Ars Technica - Gadgets",
@@ -30,9 +30,6 @@
     "anthropic",
     "anthropic claude",
     "apple",
-    "archival storage",
-    "archives",
-    "archiving",
     "arp",
     "audio",
     "automation",
@@ -43,6 +40,7 @@
     "benchmarks",
     "bfd",
     "bgp",
+    "bing",
     "biz & it",
     "blog",
     "bosch",
@@ -65,7 +63,6 @@
     "cryptography",
     "cumulus linux",
     "cve-2026-142748",
-    "data archiving",
     "data center",
     "data centers",
     "delivery drones",
@@ -79,9 +76,10 @@
     "dysprosium",
     "e-bike",
     "e-waste",
-    "eastman kodak",
     "ecommerce",
+    "eff",
     "eigrp",
+    "electronic frontier foundation",
     "encryption",
     "ergonomics",
     "espionage",
@@ -123,7 +121,7 @@
     "is-is",
     "javascript",
     "juniper",
-    "kodak",
+    "just the links",
     "lan",
     "lattices",
     "lawsuit",
@@ -136,7 +134,6 @@
     "manassas production facility",
     "meta",
     "micosoft",
-    "microfilm",
     "micron",
     "microsoft",
     "microsoft azure",
@@ -176,7 +173,6 @@
     "palo alto",
     "payment cards",
     "pbs",
-    "physical media",
     "podcast",
     "policy",
     "post quantum cryptography",
@@ -252,6 +248,37 @@
     "zipline"
   ],
   "articles": [
+    {
+      "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
+      "link": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
+      "published": "Mon, 21 Dec 2026 22:11:56 +0000",
+      "published_parsed": "2026-12-21T22:11:56+00:00",
+      "source": "Ars Technica - Gadgets",
+      "image": null,
+      "summary": "A clever workaround strips AI summaries while preserving useful search tools.",
+      "tags": [
+        "bing",
+        "eff",
+        "electronic frontier foundation",
+        "google",
+        "just the links",
+        "tech"
+      ]
+    },
+    {
+      "title": "EVPN MAC Mobility and Loop Detection",
+      "link": "https://www.packetswitch.co.uk/evpn-mac-mobility-and-loop-detection/",
+      "published": "Mon, 21 Dec 2026 19:30:23 GMT",
+      "published_parsed": "2026-12-21T19:30:23+00:00",
+      "source": "Packet Switch",
+      "image": "https://storage.ghost.io/c/27/3a/273a3b8f-882f-4589-9659-f17410001182/content/images/2026/12/vxlan-evpn-4-.png",
+      "summary": "In this post, we will look at how EVPN manages this using MAC Mobility. We will move a host's MAC address from one leaf to another and see how leafs",
+      "tags": [
+        "evpn route types and multihoming",
+        "evpn/vxlan",
+        "networking"
+      ]
+    },
     {
       "title": "FRRouting Waits a Second Before Processing OSPFv2 External Routes",
       "link": "https://blog.ipspace.net/2026/12/frr-ospf-external-delay/?utm_source=atom_feed",
@@ -840,26 +867,6 @@
         "cloud",
         "cloud storage",
         "privacy"
-      ]
-    },
-    {
-      "title": "Kodak revives microfilm production as analog backup with 500-year shelf life",
-      "link": "https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life/",
-      "published": "Wed, 09 Dec 2026 17:57:19 +0000",
-      "published_parsed": "2026-12-09T17:57:19+00:00",
-      "source": "Ars Technica - Gadgets",
-      "image": null,
-      "summary": "Microfilm offers analog backup against risk of cyberattacks, digital data loss.",
-      "tags": [
-        "archival storage",
-        "archives",
-        "archiving",
-        "data archiving",
-        "eastman kodak",
-        "kodak",
-        "microfilm",
-        "physical media",
-        "tech"
       ]
     },
     {
@@ -1635,20 +1642,6 @@
       "source": "Packet Switch",
       "image": "https://storage.ghost.io/c/27/3a/273a3b8f-882f-4589-9659-f17410001182/content/images/2026/11/ansible-course-13-.png",
       "summary": "In this part, we'll look at how to parse command output into structured data using the cli_parse module and a library of ready-made templates called",
-      "tags": [
-        "ansible-course",
-        "building and validating networks",
-        "networking"
-      ]
-    },
-    {
-      "title": "Pre and Post Checks with Ansible",
-      "link": "https://www.packetswitch.co.uk/pre-and-post-checks-with-ansible/",
-      "published": "Sat, 31 Oct 2026 12:20:40 GMT",
-      "published_parsed": "2026-10-31T12:20:40+00:00",
-      "source": "Packet Switch",
-      "image": "https://storage.ghost.io/c/27/3a/273a3b8f-882f-4589-9659-f17410001182/content/images/2026/10/ansible-course-12-.png",
-      "summary": "The idea is that before making a change, you check that the network is healthy. If it isn't, you stop, since there's no point making a change",
       "tags": [
         "ansible-course",
         "building and validating networks",

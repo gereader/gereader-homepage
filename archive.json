@@ -1,7 +1,38 @@
 {
-  "last_updated": "2026-12-21T16:42:19.597783+00:00",
-  "article_count": 2488,
+  "last_updated": "2026-12-22T00:10:54.093892+00:00",
+  "article_count": 2490,
   "articles": [
+    {
+      "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
+      "link": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
+      "published": "Mon, 21 Dec 2026 22:11:56 +0000",
+      "published_parsed": "2026-12-21T22:11:56+00:00",
+      "source": "Ars Technica - Gadgets",
+      "image": null,
+      "summary": "A clever workaround strips AI summaries while preserving useful search tools.",
+      "tags": [
+        "bing",
+        "eff",
+        "electronic frontier foundation",
+        "google",
+        "just the links",
+        "tech"
+      ]
+    },
+    {
+      "title": "EVPN MAC Mobility and Loop Detection",
+      "link": "https://www.packetswitch.co.uk/evpn-mac-mobility-and-loop-detection/",
+      "published": "Mon, 21 Dec 2026 19:30:23 GMT",
+      "published_parsed": "2026-12-21T19:30:23+00:00",
+      "source": "Packet Switch",
+      "image": "https://storage.ghost.io/c/27/3a/273a3b8f-882f-4589-9659-f17410001182/content/images/2026/12/vxlan-evpn-4-.png",
+      "summary": "In this post, we will look at how EVPN manages this using MAC Mobility. We will move a host's MAC address from one leaf to another and see how leafs",
+      "tags": [
+        "evpn route types and multihoming",
+        "evpn/vxlan",
+        "networking"
+      ]
+    },
     {
       "title": "FRRouting Waits a Second Before Processing OSPFv2 External Routes",
       "link": "https://blog.ipspace.net/2026/12/frr-ospf-external-delay/?utm_source=atom_feed",
