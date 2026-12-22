@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-22T07:22:15.377614+00:00",
-  "article_count": 2491,
+  "last_updated": "2026-12-22T20:15:57.718683+00:00",
+  "article_count": 2492,
   "articles": [
+    {
+      "title": "\"Pervert glasses\" are just the start of the wearable surveillance nightmare",
+      "link": "https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/",
+      "published": "Tue, 22 Dec 2026 14:12:21 +0000",
+      "published_parsed": "2026-12-22T14:12:21+00:00",
+      "source": "Ars Technica - Gadgets",
+      "image": null,
+      "summary": "Companies are trying to make smart glasses less creepy. But they're not the only devices recording everything around you.",
+      "tags": [
+        "flock camera",
+        "glassholes",
+        "meta smart glasses",
+        "policy",
+        "privacy",
+        "smart glasses",
+        "syndication",
+        "tech"
+      ]
+    },
     {
       "title": "Public Videos: NETCONF",
       "link": "https://blog.ipspace.net/2026/12/netconf-videos/?utm_source=atom_feed",
