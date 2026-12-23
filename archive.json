@@ -1,7 +1,20 @@
 {
-  "last_updated": "2026-12-23T03:09:06.136907+00:00",
-  "article_count": 2494,
+  "last_updated": "2026-12-23T14:41:32.487046+00:00",
+  "article_count": 2495,
   "articles": [
+    {
+      "title": "Happy Holidays and All the Best in 2027!",
+      "link": "https://blog.ipspace.net/2026/12/wrapup-2026/?utm_source=atom_feed",
+      "published": "2026-12-23T10:01:00+00:00",
+      "published_parsed": "2026-12-23T10:01:00+00:00",
+      "source": "ipSpace Blog",
+      "image": "https://blog.ipspace.net/2026/12/santa-router.png",
+      "summary": "Would you believe it: another year has gone by. Try disconnecting from the crazy pace of the networking world, leaving the AI companions alone for a few days, and focusing on your loved ones. OTOH, if you get irresistibly bored, I have a few hands-on challenges for you (still better than...",
+      "tags": [
+        "networking",
+        "worth reading"
+      ]
+    },
     {
       "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
       "link": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
