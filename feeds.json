@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T14:41:45.903963+00:00",
+  "last_updated": "2026-12-24T22:35:29.287403+00:00",
   "article_count": 116,
   "sources": [
     "Ars Technica - Gadgets",
@@ -45,6 +45,7 @@
     "biz & it",
     "blog",
     "bosch",
+    "bridged overlay",
     "bridging",
     "broadcom",
     "building and validating networks",
@@ -87,7 +88,6 @@
     "ergonomics",
     "espionage",
     "evpn",
-    "evpn route types and multihoming",
     "evpn/vxlan",
     "evpn/vxlan fundamentals",
     "exploits",
@@ -404,7 +404,7 @@
       "image": "https://storage.ghost.io/c/27/3a/273a3b8f-882f-4589-9659-f17410001182/content/images/2026/12/vxlan-evpn-4-.png",
       "summary": "In this post, we will look at how EVPN manages this using MAC Mobility. We will move a host's MAC address from one leaf to another and see how leafs",
       "tags": [
-        "evpn route types and multihoming",
+        "bridged overlay",
         "evpn/vxlan",
         "networking"
       ]
@@ -785,7 +785,7 @@
       "image": "https://storage.ghost.io/c/27/3a/273a3b8f-882f-4589-9659-f17410001182/content/images/2026/12/vxlan-evpn-3-.png",
       "summary": "How EVPN multihoming with ESI LAG works on Junos, covering Type 1 and Type 4 routes, DF election, aliasing, mass withdrawal and split horizon.",
       "tags": [
-        "evpn route types and multihoming",
+        "bridged overlay",
         "evpn/vxlan",
         "networking"
       ]
