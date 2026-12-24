@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-24T03:02:16.658841+00:00",
-  "article_count": 117,
+  "last_updated": "2026-12-24T14:41:45.903963+00:00",
+  "article_count": 116,
   "sources": [
     "Ars Technica - Gadgets",
     "Ars Technica - Tech",
@@ -11,6 +11,7 @@
     "ipSpace Blog"
   ],
   "tags": [
+    "2026",
     "accesskit",
     "aci",
     "acquisitions",
@@ -102,12 +103,12 @@
     "fraud",
     "frontier",
     "g20 summit",
-    "garage door opener",
     "gazelle",
     "generative ai",
     "glassholes",
     "google",
     "gpui",
+    "grapheneos",
     "gre",
     "grok bot",
     "hacking",
@@ -138,6 +139,7 @@
     "lisp",
     "llms",
     "load balancing",
+    "m-vave",
     "malware",
     "manassas production facility",
     "meta",
@@ -227,6 +229,7 @@
     "traffic engineering",
     "training",
     "trees",
+    "trmnl",
     "tvs",
     "u.s. state department",
     "ubuntu",
@@ -255,6 +258,25 @@
     "zipline"
   ],
   "articles": [
+    {
+      "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+      "link": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+      "published": "Thu, 24 Dec 2026 13:00:41 +0000",
+      "published_parsed": "2026-12-24T13:00:41+00:00",
+      "source": "Ars Technica - Gadgets",
+      "image": null,
+      "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
+      "tags": [
+        "2026",
+        "features",
+        "grapheneos",
+        "m-vave",
+        "microsoft",
+        "tech",
+        "trmnl",
+        "xbox"
+      ]
+    },
     {
       "title": "Roku's home screen is recommending Fox apps following acquisition",
       "link": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
@@ -819,21 +841,6 @@
         "tech",
         "wing",
         "zipline"
-      ]
-    },
-    {
-      "title": "myQ revises terms of service after seeking “irrevocable” rights to users’ footage",
-      "link": "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/",
-      "published": "Fri, 11 Dec 2026 18:41:06 +0000",
-      "published_parsed": "2026-12-11T18:41:06+00:00",
-      "source": "Ars Technica - Gadgets",
-      "image": null,
-      "summary": "Previous terms forced users to allow their footage to be used for AI training.",
-      "tags": [
-        "garage door opener",
-        "privacy",
-        "smart home",
-        "tech"
       ]
     },
     {
@@ -1962,18 +1969,6 @@
       "summary": "When I implemented prefix filters in netlab ( release 1.9.0 ), I wanted them to match the final device configurations as closely as possible, including the one prefix per entry rule to match the device configuration sequence numbers. That worked well, but resulted in YAML bloat, since each matching...",
       "tags": [
         "netlab",
-        "networking"
-      ]
-    },
-    {
-      "title": "Public Videos: Reliability Theory",
-      "link": "https://blog.ipspace.net/2026/09/reliability-videos/?utm_source=atom_feed",
-      "published": "2026-09-25T09:03:00+02:00",
-      "published_parsed": "2026-09-25T09:03:00+02:00",
-      "source": "ipSpace Blog",
-      "image": "https://blog.ipspace.net/2026/09/chatgpt-reliability.png",
-      "summary": "The 5-hour Reliability Theory: Networking through a Systems Analysis Lens webinar by Rachel Traylor is now available without a valid ipSpace.net account. Enjoy! Explore To watch more free ipSpace.net videos, browse them here , or click the Access Free Content button in any webinar roadmap .",
-      "tags": [
         "networking"
       ]
     }
