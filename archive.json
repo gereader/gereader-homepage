@@ -1,7 +1,22 @@
 {
-  "last_updated": "2026-12-25T02:55:00.852394+00:00",
-  "article_count": 2497,
+  "last_updated": "2026-12-25T14:34:18.214496+00:00",
+  "article_count": 2498,
   "articles": [
+    {
+      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+      "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+      "published": "Fri, 25 Dec 2026 11:00:28 +0000",
+      "published_parsed": "2026-12-25T11:00:28+00:00",
+      "source": "Ars Technica - Gadgets",
+      "image": null,
+      "summary": "This holiday season, give the gift of repairability.",
+      "tags": [
+        "ifixit",
+        "right to repair",
+        "syndication",
+        "tech"
+      ]
+    },
     {
       "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
       "link": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",

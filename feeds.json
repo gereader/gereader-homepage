@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T02:55:00.871518+00:00",
+  "last_updated": "2026-12-25T14:34:18.242928+00:00",
   "article_count": 116,
   "sources": [
     "Ars Technica - Gadgets",
@@ -20,11 +20,9 @@
     "agents",
     "ai",
     "ai data centers",
-    "ai drones",
     "ai scraping",
     "ai servers",
     "amazon",
-    "amazon prime air",
     "amazon web services",
     "ansible",
     "ansible-course",
@@ -69,7 +67,6 @@
     "cve-2026-145930",
     "data center",
     "data centers",
-    "delivery drones",
     "design",
     "dhcp",
     "dirty frag",
@@ -78,7 +75,6 @@
     "dmvpn",
     "dns",
     "docker",
-    "drones",
     "e-bike",
     "ecommerce",
     "eff",
@@ -91,13 +87,11 @@
     "evpn/vxlan",
     "evpn/vxlan fundamentals",
     "exploits",
-    "faa",
     "fabric",
     "facebook",
     "features",
     "firewall",
     "flock camera",
-    "flytrex",
     "foldables",
     "fox",
     "fraud",
@@ -117,6 +111,7 @@
     "high availability",
     "hisense",
     "history",
+    "ifixit",
     "iis",
     "inference",
     "instagram",
@@ -182,7 +177,6 @@
     "podcast",
     "policy",
     "post quantum cryptography",
-    "prime air",
     "privacy",
     "prompts",
     "python",
@@ -191,6 +185,7 @@
     "railroads",
     "rdagent",
     "reviews",
+    "right to repair",
     "robotics",
     "robots",
     "rog ally",
@@ -249,15 +244,28 @@
     "wikimedia foundation",
     "wikipedia",
     "windows",
-    "wing",
     "worth reading",
     "xbox",
     "xbox rog ally",
     "xi xinping",
-    "zerodays",
-    "zipline"
+    "zerodays"
   ],
   "articles": [
+    {
+      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+      "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+      "published": "Fri, 25 Dec 2026 11:00:28 +0000",
+      "published_parsed": "2026-12-25T11:00:28+00:00",
+      "source": "Ars Technica - Gadgets",
+      "image": null,
+      "summary": "This holiday season, give the gift of repairability.",
+      "tags": [
+        "ifixit",
+        "right to repair",
+        "syndication",
+        "tech"
+      ]
+    },
     {
       "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
       "link": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
@@ -818,29 +826,6 @@
         "biz & it",
         "broadcom",
         "vmware"
-      ]
-    },
-    {
-      "title": "Noise complaints soar as delivery drones reach more US cities, FAA data shows",
-      "link": "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/",
-      "published": "Fri, 11 Dec 2026 19:25:36 +0000",
-      "published_parsed": "2026-12-11T19:25:36+00:00",
-      "source": "Ars Technica - Gadgets",
-      "image": null,
-      "summary": "See where delivery drone noise is becoming a problem and how you can track it.",
-      "tags": [
-        "ai drones",
-        "amazon",
-        "amazon prime air",
-        "delivery drones",
-        "drones",
-        "faa",
-        "features",
-        "flytrex",
-        "prime air",
-        "tech",
-        "wing",
-        "zipline"
       ]
     },
     {
