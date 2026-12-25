@@ -1,7 +1,21 @@
 {
-  "last_updated": "2026-12-25T14:34:18.214496+00:00",
-  "article_count": 2498,
+  "last_updated": "2026-12-25T22:34:39.615368+00:00",
+  "article_count": 2499,
   "articles": [
+    {
+      "title": "EVPN MAC-VRF and Service Types",
+      "link": "https://www.packetswitch.co.uk/evpn-mac-vrf-and-service-types/",
+      "published": "Fri, 25 Dec 2026 20:50:53 GMT",
+      "published_parsed": "2026-12-25T20:50:53+00:00",
+      "source": "Packet Switch",
+      "image": "https://storage.ghost.io/c/27/3a/273a3b8f-882f-4589-9659-f17410001182/content/images/2026/12/vxlan-evpn-5-.png",
+      "summary": "Learn how MAC-VRF keeps tenants separate in an EVPN/VXLAN fabric on Junos, with a look at service types, VLAN translation and normalization.",
+      "tags": [
+        "bridged overlay",
+        "evpn/vxlan",
+        "networking"
+      ]
+    },
     {
       "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
       "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
