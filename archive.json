@@ -1,7 +1,21 @@
 {
-  "last_updated": "2026-12-26T02:47:27.434643+00:00",
-  "article_count": 2499,
+  "last_updated": "2026-12-26T13:59:41.601101+00:00",
+  "article_count": 2500,
   "articles": [
+    {
+      "title": "Validating Network Data with Pydantic",
+      "link": "https://www.packetswitch.co.uk/validating-network-data-with-pydantic/",
+      "published": "Sat, 26 Dec 2026 11:35:54 GMT",
+      "published_parsed": "2026-12-26T11:35:54+00:00",
+      "source": "Packet Switch",
+      "image": "https://storage.ghost.io/c/27/3a/273a3b8f-882f-4589-9659-f17410001182/content/images/2026/12/blog-banners-all-12-.png",
+      "summary": "How to use Pydantic to validate network data in YAML files, with VLAN and firewall examples, a pre-commit hook and a CI/CD pipeline.",
+      "tags": [
+        "netdevops",
+        "networking",
+        "python"
+      ]
+    },
     {
       "title": "EVPN MAC-VRF and Service Types",
       "link": "https://www.packetswitch.co.uk/evpn-mac-vrf-and-service-types/",
