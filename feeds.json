@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-27T02:19:45.828182+00:00",
-  "article_count": 116,
+  "last_updated": "2026-12-27T14:16:30.126245+00:00",
+  "article_count": 115,
   "sources": [
     "Ars Technica - Gadgets",
     "Ars Technica - Tech",
@@ -1940,19 +1940,6 @@
       "tags": [
         "networking",
         "worth reading"
-      ]
-    },
-    {
-      "title": "Prefix Sets: Simplifying netlab ACLs and Prefix Filters",
-      "link": "https://blog.ipspace.net/2026/09/netlab-prefix-sets/?utm_source=atom_feed",
-      "published": "2026-09-28T08:16:00+02:00",
-      "published_parsed": "2026-09-28T08:16:00+02:00",
-      "source": "ipSpace Blog",
-      "image": null,
-      "summary": "When I implemented prefix filters in netlab ( release 1.9.0 ), I wanted them to match the final device configurations as closely as possible, including the one prefix per entry rule to match the device configuration sequence numbers. That worked well, but resulted in YAML bloat, since each matching...",
-      "tags": [
-        "netlab",
-        "networking"
       ]
     }
   ]
