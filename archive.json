@@ -1,7 +1,37 @@
 {
-  "last_updated": "2026-12-28T02:42:34.638203+00:00",
-  "article_count": 2500,
+  "last_updated": "2026-12-28T17:33:22.414314+00:00",
+  "article_count": 2502,
   "articles": [
+    {
+      "title": "2026 was the year that AI changed security forever",
+      "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "published": "Mon, 28 Dec 2026 13:00:38 +0000",
+      "published_parsed": "2026-12-28T13:00:38+00:00",
+      "source": "Ars Technica - Tech",
+      "image": null,
+      "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+      "tags": [
+        "ai",
+        "biz & it",
+        "exploits",
+        "security",
+        "vulnerabilities"
+      ]
+    },
+    {
+      "title": "EVPN/VXLAN Underlay and Overlay Options (eBGP, OSPF and iBGP)",
+      "link": "https://www.packetswitch.co.uk/evpnvxlan-underlay-and-overlay-options-ebgp-ospf-and-ibgp/",
+      "published": "Mon, 28 Dec 2026 10:15:57 GMT",
+      "published_parsed": "2026-12-28T10:15:57+00:00",
+      "source": "Packet Switch",
+      "image": "https://storage.ghost.io/c/27/3a/273a3b8f-882f-4589-9659-f17410001182/content/images/2026/12/blog-banners-all-13-.png",
+      "summary": "Learn how to build the underlay and overlay for EVPN/VXLAN using OSPF, eBGP and iBGP on Junos, and when you might pick one over the other.",
+      "tags": [
+        "juniper",
+        "network",
+        "networking"
+      ]
+    },
     {
       "title": "Validating Network Data with Pydantic",
       "link": "https://www.packetswitch.co.uk/validating-network-data-with-pydantic/",

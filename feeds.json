@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-28T02:42:34.668212+00:00",
-  "article_count": 115,
+  "last_updated": "2026-12-28T17:33:22.435474+00:00",
+  "article_count": 114,
   "sources": [
     "Ars Technica - Gadgets",
     "Ars Technica - Tech",
@@ -249,6 +249,36 @@
     "zerodays"
   ],
   "articles": [
+    {
+      "title": "2026 was the year that AI changed security forever",
+      "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "published": "Mon, 28 Dec 2026 13:00:38 +0000",
+      "published_parsed": "2026-12-28T13:00:38+00:00",
+      "source": "Ars Technica - Tech",
+      "image": null,
+      "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+      "tags": [
+        "ai",
+        "biz & it",
+        "exploits",
+        "security",
+        "vulnerabilities"
+      ]
+    },
+    {
+      "title": "EVPN/VXLAN Underlay and Overlay Options (eBGP, OSPF and iBGP)",
+      "link": "https://www.packetswitch.co.uk/evpnvxlan-underlay-and-overlay-options-ebgp-ospf-and-ibgp/",
+      "published": "Mon, 28 Dec 2026 10:15:57 GMT",
+      "published_parsed": "2026-12-28T10:15:57+00:00",
+      "source": "Packet Switch",
+      "image": "https://storage.ghost.io/c/27/3a/273a3b8f-882f-4589-9659-f17410001182/content/images/2026/12/blog-banners-all-13-.png",
+      "summary": "Learn how to build the underlay and overlay for EVPN/VXLAN using OSPF, eBGP and iBGP on Junos, and when you might pick one over the other.",
+      "tags": [
+        "juniper",
+        "network",
+        "networking"
+      ]
+    },
     {
       "title": "Validating Network Data with Pydantic",
       "link": "https://www.packetswitch.co.uk/validating-network-data-with-pydantic/",
@@ -1504,24 +1534,6 @@
       ]
     },
     {
-      "title": "Windows 0-day dropped by disgruntled researcher hands hackers System rights",
-      "link": "https://arstechnica.com/security/2026/11/windows-0-day-dropped-by-disgruntled-researcher-hands-hackers-system-rights/",
-      "published": "Fri, 13 Nov 2026 16:26:32 +0000",
-      "published_parsed": "2026-11-13T16:26:32+00:00",
-      "source": "Ars Technica - Tech",
-      "image": null,
-      "summary": "\"SignDrop\" exploit lets local users gain all-powerful System rights.",
-      "tags": [
-        "biz & it",
-        "exploits",
-        "microsoft",
-        "security",
-        "vulnerabilities",
-        "windows",
-        "zerodays"
-      ]
-    },
-    {
       "title": "Public Videos: EVPN Technical Deep Dive",
       "link": "https://blog.ipspace.net/2026/11/evpn-routing-videos/?utm_source=atom_feed",
       "published": "2026-11-13T07:51:00+02:00",
@@ -1664,19 +1676,6 @@
       "tags": [
         "netlab",
         "networking"
-      ]
-    },
-    {
-      "title": "Python Getters, Setters and @property Decorator",
-      "link": "https://www.packetswitch.co.uk/python-getters-setters-and-property-decorator/",
-      "published": "Sun, 01 Nov 2026 18:35:00 GMT",
-      "published_parsed": "2026-11-01T18:35:00+00:00",
-      "source": "Packet Switch",
-      "image": "https://storage.ghost.io/c/27/3a/273a3b8f-882f-4589-9659-f17410001182/content/images/2025/02/functions--methods-and-self-2-.png",
-      "summary": "When I first started working with Python classes, some of the most confusing topics were getters, setters, and @property. There are plenty of tutorials on how to use them",
-      "tags": [
-        "networking",
-        "python"
       ]
     },
     {
@@ -1927,19 +1926,6 @@
       "tags": [
         "networking",
         "srv6"
-      ]
-    },
-    {
-      "title": "MUST Bookmark: Watch the Net",
-      "link": "https://blog.ipspace.net/2026/09/worth-reading-watch-the-net/?utm_source=atom_feed",
-      "published": "2026-09-29T08:22:00+02:00",
-      "published_parsed": "2026-09-29T08:22:00+02:00",
-      "source": "ipSpace Blog",
-      "image": null,
-      "summary": "Andre Toonk published yet another Internet-measuring tool: watchthenet.com tries to ping every IPv4 address every few hours (probing every /24 every 49 seconds), resulting in a rapidly updated state of the Internet. If an ISP has a bad hair day, Andre knows within minutes. Make sure you bookmark...",
-      "tags": [
-        "networking",
-        "worth reading"
       ]
     }
   ]
