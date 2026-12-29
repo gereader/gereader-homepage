@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-29T01:34:51.547910+00:00",
-  "article_count": 114,
+  "last_updated": "2026-12-29T15:39:21.836296+00:00",
+  "article_count": 113,
   "sources": [
     "Ars Technica - Gadgets",
     "Ars Technica - Tech",
@@ -1913,19 +1913,6 @@
       "tags": [
         "networking",
         "worth reading"
-      ]
-    },
-    {
-      "title": "Configuring SRv6 on Junos (Locator and IGP)",
-      "link": "https://blog.ipspace.net/2026/09/srv6-junos/?utm_source=atom_feed",
-      "published": "2026-09-30T08:14:00+02:00",
-      "published_parsed": "2026-09-30T08:14:00+02:00",
-      "source": "ipSpace Blog",
-      "image": null,
-      "summary": "I wanted to make my SRv6 lab examples usable with more platforms. Adding netlab Junos SRv6 support (included in the 26.10 release) was relatively easy; here’s what I learned while working on the pull request : Read more …",
-      "tags": [
-        "networking",
-        "srv6"
       ]
     }
   ]
