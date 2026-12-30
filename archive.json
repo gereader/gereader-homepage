@@ -1,7 +1,37 @@
 {
-  "last_updated": "2026-12-30T07:42:18.350681+00:00",
-  "article_count": 2502,
+  "last_updated": "2026-12-30T20:35:27.362718+00:00",
+  "article_count": 2504,
   "articles": [
+    {
+      "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
+      "link": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
+      "published": "Wed, 30 Dec 2026 13:00:27 +0000",
+      "published_parsed": "2026-12-30T13:00:27+00:00",
+      "source": "Ars Technica - Gadgets",
+      "image": null,
+      "summary": "Op-ed: A fridge should keep food cold, even without the latest software.",
+      "tags": [
+        "2026",
+        "consumer advocacy",
+        "smart home",
+        "software",
+        "tech"
+      ]
+    },
+    {
+      "title": "EVPN-VXLAN Centrally Routed Bridging (CRB)",
+      "link": "https://www.packetswitch.co.uk/evpn-vxlan-centrally-routed-bridging-crb/",
+      "published": "Wed, 30 Dec 2026 12:47:29 GMT",
+      "published_parsed": "2026-12-30T12:47:29+00:00",
+      "source": "Packet Switch",
+      "image": "https://storage.ghost.io/c/27/3a/273a3b8f-882f-4589-9659-f17410001182/content/images/2026/12/vxlan-evpn-6-.png",
+      "summary": "Learn how inter-VLAN routing works in EVPN/VXLAN with centrally routed bridging (CRB), using a virtual gateway on the spines in Junos.",
+      "tags": [
+        "evpn/vxlan",
+        "inter-vlan routing (crb/erb)",
+        "networking"
+      ]
+    },
     {
       "title": "2026 was the year that AI changed security forever",
       "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
