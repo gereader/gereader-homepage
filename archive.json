@@ -1,7 +1,21 @@
 {
-  "last_updated": "2026-12-31T15:07:19.222333+00:00",
-  "article_count": 2504,
+  "last_updated": "2026-12-31T23:15:41.552478+00:00",
+  "article_count": 2505,
   "articles": [
+    {
+      "title": "Using Multiple GlobalProtect Gateways with Palo Alto Firewalls",
+      "link": "https://www.packetswitch.co.uk/using-multiple-globalprotect-gateways-with-palo-alto/",
+      "published": "Thu, 31 Dec 2026 18:20:35 GMT",
+      "published_parsed": "2026-12-31T18:20:35+00:00",
+      "source": "Packet Switch",
+      "image": "https://storage.ghost.io/c/27/3a/273a3b8f-882f-4589-9659-f17410001182/content/images/2026/12/blog-banners-all-14-.png",
+      "summary": "In this post, we will look at how to manage multiple GlobalProtect gateways with Palo Alto firewalls, and how the GlobalProtect app decides which",
+      "tags": [
+        "firewall",
+        "networking",
+        "palo alto"
+      ]
+    },
     {
       "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
       "link": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
