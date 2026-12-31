@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-31T03:28:44.120034+00:00",
-  "article_count": 113,
+  "last_updated": "2026-12-31T15:07:19.246256+00:00",
+  "article_count": 112,
   "sources": [
     "Ars Technica - Gadgets",
     "Ars Technica - Tech",
@@ -1899,19 +1899,6 @@
       "tags": [
         "netlab",
         "networking"
-      ]
-    },
-    {
-      "title": "Worth Reading: Don't Fight the Users' Desire Paths",
-      "link": "https://blog.ipspace.net/2026/10/worth-reading-desire-paths/?utm_source=atom_feed",
-      "published": "2026-10-02T07:38:00+02:00",
-      "published_parsed": "2026-10-02T07:38:00+02:00",
-      "source": "ipSpace Blog",
-      "image": null,
-      "summary": "Chris Siebenmann publishes articles written from an interesting perspective: he’s a Unix herder at a university (based on my ancient, similar experience, that’s usually worse than herding cats). In one of his recent articles, he applied the desire paths ideas to IT: don’t fight how people are doing...",
-      "tags": [
-        "networking",
-        "worth reading"
       ]
     }
   ]
