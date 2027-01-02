@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-02T03:10:06.488188+00:00",
+  "last_updated": "2027-01-02T14:17:38.066462+00:00",
   "article_count": 112,
   "sources": [
     "Ars Technica - Gadgets",
@@ -248,7 +248,21 @@
   ],
   "articles": [
     {
-      "title": "Using Juniper MCP Server with Claude",
+      "title": "Edge Routed Bridging (ERB) with Asymmetric IRB",
+      "link": "https://www.packetswitch.co.uk/edge-routed-bridging-erb-with-asymmetric-irb/",
+      "published": "Sat, 02 Jan 2027 12:07:44 GMT",
+      "published_parsed": "2027-01-02T12:07:44+00:00",
+      "source": "Packet Switch",
+      "image": "https://storage.ghost.io/c/27/3a/273a3b8f-882f-4589-9659-f17410001182/content/images/2027/01/vxlan-evpn-7--1.png",
+      "summary": "How Edge Routed Bridging (ERB) with asymmetric IRB works in EVPN/VXLAN, with Junos config, packet captures and a step-by-step packet flow.",
+      "tags": [
+        "evpn/vxlan",
+        "inter-vlan routing (crb/erb)",
+        "networking"
+      ]
+    },
+    {
+      "title": "Using Junos MCP Server with Claude",
       "link": "https://www.packetswitch.co.uk/using-juniper-mcp-server-with-claude/",
       "published": "Fri, 01 Jan 2027 14:29:14 GMT",
       "published_parsed": "2027-01-01T14:29:14+00:00",
@@ -1086,8 +1100,8 @@
     {
       "title": "EVPN/VXLAN Introduction",
       "link": "https://www.packetswitch.co.uk/evpn-vxlan-introduction/",
-      "published": "Sun, 06 Dec 2026 09:42:03 GMT",
-      "published_parsed": "2026-12-06T09:42:03+00:00",
+      "published": "Sat, 05 Dec 2026 12:20:00 GMT",
+      "published_parsed": "2026-12-05T12:20:00+00:00",
       "source": "Packet Switch",
       "image": "https://storage.ghost.io/c/27/3a/273a3b8f-882f-4589-9659-f17410001182/content/images/2026/12/vxlan-evpn.png",
       "summary": "When I was learning EVPN/VXLAN, one of the most confusing parts was understanding the difference between VXLAN and EVPN, and how they work together",
@@ -1388,19 +1402,6 @@
         "llms",
         "privacy",
         "security"
-      ]
-    },
-    {
-      "title": "mcast-tools - Friendly Multicast Testing for Network Labs",
-      "link": "https://www.packetswitch.co.uk/mcast-tools-friendly-multicast-testing-for-network-labs/",
-      "published": "Fri, 20 Nov 2026 17:16:58 GMT",
-      "published_parsed": "2026-11-20T17:16:58+00:00",
-      "source": "Packet Switch",
-      "image": "https://storage.ghost.io/c/27/3a/273a3b8f-882f-4589-9659-f17410001182/content/images/2026/11/blog-banners-all-7-.png",
-      "summary": "mcast-tools is a small Python package that gives you a multicast sender and receiver you can run on any host. It comes with three main commands",
-      "tags": [
-        "network",
-        "networking"
       ]
     },
     {

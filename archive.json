@@ -1,7 +1,21 @@
 {
-  "last_updated": "2027-01-02T03:10:06.455970+00:00",
-  "article_count": 2506,
+  "last_updated": "2027-01-02T14:17:38.040492+00:00",
+  "article_count": 2507,
   "articles": [
+    {
+      "title": "Edge Routed Bridging (ERB) with Asymmetric IRB",
+      "link": "https://www.packetswitch.co.uk/edge-routed-bridging-erb-with-asymmetric-irb/",
+      "published": "Sat, 02 Jan 2027 12:07:44 GMT",
+      "published_parsed": "2027-01-02T12:07:44+00:00",
+      "source": "Packet Switch",
+      "image": "https://storage.ghost.io/c/27/3a/273a3b8f-882f-4589-9659-f17410001182/content/images/2027/01/vxlan-evpn-7--1.png",
+      "summary": "How Edge Routed Bridging (ERB) with asymmetric IRB works in EVPN/VXLAN, with Junos config, packet captures and a step-by-step packet flow.",
+      "tags": [
+        "evpn/vxlan",
+        "inter-vlan routing (crb/erb)",
+        "networking"
+      ]
+    },
     {
       "title": "Using Juniper MCP Server with Claude",
       "link": "https://www.packetswitch.co.uk/using-juniper-mcp-server-with-claude/",
